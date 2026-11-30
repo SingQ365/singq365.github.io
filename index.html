@@ -21,6 +21,12 @@ p{margin:0 0 14px}
 .btn{display:inline-block;background:var(--blue);color:#fff;text-decoration:none;font-weight:600;padding:13px 26px;border-radius:12px}
 .dl{display:flex;flex-wrap:wrap;gap:10px}
 .btn.off{background:var(--card);color:var(--mute);border:1px solid var(--line);cursor:default;font-weight:500}
+.also{display:flex;align-items:center;margin-bottom:28px}
+.also-pic{flex:0 0 50%;display:flex;justify-content:center}
+.also-pic svg{width:min(170px,80%);height:auto;filter:drop-shadow(0 8px 18px rgba(10,79,224,.28))}
+.also-text{flex:0 0 50%}
+.also-text p:last-child{margin-bottom:0}
+@media (max-width:520px){.also{flex-direction:column}.also-pic,.also-text{flex-basis:auto;width:100%}.also-pic{margin-bottom:16px}.also-pic svg{width:110px}}
 .small{font-size:14px;color:var(--mute)}
 ol{padding-left:22px;margin:0}
 ol li{margin-bottom:8px}
@@ -43,8 +49,20 @@ footer{border-top:1px solid var(--line);margin-top:56px;padding-top:20px;font-si
 <main>
 <h1>SingQ X</h1>
 <p class="tagline"><b>인공지능 시대 최첨단 노래 반주 추출기</b><span lang="en">A state-of-the-art backing track extractor for the age of AI.</span></p>
+<div class="also">
+<div class="also-pic"><svg viewBox="0 0 200 200" role="img" aria-label="더하기 표시">
+<defs><linearGradient id="plusG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4d9bff"/><stop offset="1" stop-color="#0a4fe0"/></linearGradient></defs>
+<circle cx="100" cy="100" r="92" fill="url(#plusG)"/>
+<circle cx="100" cy="100" r="92" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="3"/>
+<circle cx="76" cy="62" r="40" fill="#fff" fill-opacity=".12"/>
+<rect x="88" y="48" width="24" height="104" rx="12" fill="#fff"/>
+<rect x="48" y="88" width="104" height="24" rx="12" fill="#fff"/>
+</svg></div>
+<div class="also-text">
 <p>SingQ는 "음악이고 뭐고 노래고 뭐고, 내게 필요한 건 아주 쉽고 빠르게 유튜브 동영상 다운로드가 되는 무료 프로그램이야"라고 하시는 분들을 위한 앱이기도 합니다.</p>
-<p lang="en" style="margin-bottom:28px">SingQ is also for those who say, "Forget music, forget singing. All I need is a free program that downloads YouTube videos, quick and easy."</p>
+<p lang="en">SingQ is also for those who say, "Forget music, forget singing. All I need is a free program that downloads YouTube videos, quick and easy."</p>
+</div>
+</div>
 <p class="dl"><a class="btn" href="https://github.com/SingQ365/singq365.github.io/releases/latest/download/SingQ-X.dmg">Mac용 내려받기</a><a class="btn" href="https://github.com/SingQ365/singq365.github.io/releases/latest/download/SingQ-X-Windows.zip">Windows용 내려받기</a></p>
 <p class="small">Mac: macOS 14 이상, Apple Silicon 맥 · Windows: Windows 10·11 64비트, 메모리 8GB 이상 권장 · 무료<br>Arm 기반 Windows PC(Snapdragon 등)는 <a href="https://github.com/SingQ365/singq365.github.io/releases/latest/download/SingQ-X-Windows-arm64.zip">Arm64용</a>을 받으세요.</p>
 
