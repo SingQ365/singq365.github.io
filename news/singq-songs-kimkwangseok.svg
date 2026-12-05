@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="김광석 노래모음이 나왔어요! 김광석 노래 21곡, 영상 26개. 지금 SingQ Songs에서 '김광석'을 눌러보세요!">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b1f3a"/><stop offset=".55" stop-color="#5b3a5e"/><stop offset="1" stop-color="#d9784a"/></linearGradient>
+<radialGradient id="sun" cx=".5" cy="1.02" r=".42"><stop offset="0" stop-color="#ffd59a" stop-opacity=".75"/><stop offset="1" stop-color="#ffd59a" stop-opacity="0"/></radialGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff6da"/><stop offset="1" stop-color="#ffc46b"/></linearGradient>
+<filter id="sh" x="-10%" y="-30%" width="120%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#120a20" flood-opacity=".55"/></filter>
+<clipPath id="clip"><rect width="1200" height="420" rx="28"/></clipPath>
+</defs>
+<style>
+.sc{opacity:0;animation:sc 12s infinite;transform-box:fill-box;transform-origin:center}
+.s2{animation-delay:4s}.s3{animation-delay:8s}
+@keyframes sc{0%{opacity:0;transform:translateY(16px)}4%{opacity:1;transform:none}29%{opacity:1;transform:none}33.3%{opacity:0;transform:translateY(-12px)}100%{opacity:0}}
+.ft{animation:ft linear infinite;opacity:0}
+@keyframes ft{0%{transform:translateY(0);opacity:0}15%{opacity:.3}85%{opacity:.3}100%{transform:translateY(-470px);opacity:0}}
+.st{animation:tw 3s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes tw{0%,100%{opacity:.2}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.ft,.st{animation:none}.sc{animation:none}.s1{opacity:1}}
+</style>
+<g clip-path="url(#clip)">
+<rect width="1200" height="420" fill="url(#bg)"/>
+<rect width="1200" height="420" fill="url(#sun)"/>
+<circle class="st" cx="392.1" cy="37.0" r="1.7" fill="#fff" style="animation-delay:0.22s"/>
+<circle class="st" cx="642.3" cy="78.2" r="0.9" fill="#fff" style="animation-delay:1.52s"/>
+<circle class="st" cx="54.2" cy="91.3" r="0.9" fill="#fff" style="animation-delay:0.27s"/>
+<circle class="st" cx="510.9" cy="166.8" r="1.0" fill="#fff" style="animation-delay:0.67s"/>
+<circle class="st" cx="750.4" cy="190.0" r="1.6" fill="#fff" style="animation-delay:1.19s"/>
+<circle class="st" cx="1162.0" cy="16.9" r="2.0" fill="#fff" style="animation-delay:0.87s"/>
+<circle class="st" cx="180.2" cy="30.6" r="1.2" fill="#fff" style="animation-delay:2.45s"/>
+<circle class="st" cx="223.3" cy="119.7" r="1.7" fill="#fff" style="animation-delay:1.12s"/>
+<circle class="st" cx="656.3" cy="20.1" r="0.9" fill="#fff" style="animation-delay:0.62s"/>
+<circle class="st" cx="812.9" cy="90.1" r="1.2" fill="#fff" style="animation-delay:1.76s"/>
+<circle class="st" cx="544.8" cy="65.6" r="1.9" fill="#fff" style="animation-delay:2.10s"/>
+<circle class="st" cx="298.0" cy="118.3" r="1.5" fill="#fff" style="animation-delay:2.63s"/>
+<circle class="st" cx="870.7" cy="63.3" r="2.2" fill="#fff" style="animation-delay:0.35s"/>
+<circle class="st" cx="503.4" cy="153.4" r="1.0" fill="#fff" style="animation-delay:1.47s"/>
+<circle class="st" cx="56.3" cy="136.3" r="1.9" fill="#fff" style="animation-delay:1.72s"/>
+<circle class="st" cx="1043.1" cy="68.2" r="1.8" fill="#fff" style="animation-delay:1.78s"/>
+<circle class="st" cx="694.3" cy="95.6" r="2.0" fill="#fff" style="animation-delay:2.83s"/>
+<circle class="st" cx="569.4" cy="135.5" r="0.9" fill="#fff" style="animation-delay:2.10s"/>
+<circle class="st" cx="773.6" cy="198.7" r="2.0" fill="#fff" style="animation-delay:0.85s"/>
+<circle class="st" cx="465.2" cy="136.4" r="0.8" fill="#fff" style="animation-delay:1.39s"/>
+<circle class="st" cx="208.3" cy="30.5" r="0.9" fill="#fff" style="animation-delay:2.30s"/>
+<circle class="st" cx="162.6" cy="55.5" r="1.3" fill="#fff" style="animation-delay:2.61s"/>
+<circle class="st" cx="105.1" cy="94.2" r="1.6" fill="#fff" style="animation-delay:2.65s"/>
+<circle class="st" cx="976.8" cy="173.9" r="1.2" fill="#fff" style="animation-delay:1.25s"/>
+<circle class="st" cx="433.3" cy="177.8" r="2.1" fill="#fff" style="animation-delay:0.45s"/>
+<circle class="st" cx="217.9" cy="52.5" r="1.1" fill="#fff" style="animation-delay:1.45s"/>
+<circle class="st" cx="705.2" cy="58.4" r="0.8" fill="#fff" style="animation-delay:1.26s"/>
+<circle class="st" cx="445.7" cy="116.7" r="2.1" fill="#fff" style="animation-delay:2.07s"/>
+<circle class="st" cx="618.3" cy="126.6" r="1.7" fill="#fff" style="animation-delay:0.16s"/>
+<circle class="st" cx="1071.4" cy="157.8" r="2.0" fill="#fff" style="animation-delay:2.39s"/>
+<circle class="st" cx="473.0" cy="84.6" r="0.9" fill="#fff" style="animation-delay:1.90s"/>
+<circle class="st" cx="83.5" cy="20.9" r="1.1" fill="#fff" style="animation-delay:0.49s"/>
+<circle class="st" cx="411.3" cy="18.1" r="0.8" fill="#fff" style="animation-delay:0.45s"/>
+<circle class="st" cx="129.7" cy="77.8" r="0.8" fill="#fff" style="animation-delay:2.62s"/>
+<circle class="st" cx="734.6" cy="36.5" r="1.2" fill="#fff" style="animation-delay:1.04s"/>
+<circle class="st" cx="439.7" cy="31.6" r="2.0" fill="#fff" style="animation-delay:2.98s"/>
+<circle class="st" cx="559.9" cy="100.9" r="0.9" fill="#fff" style="animation-delay:0.31s"/>
+<circle class="st" cx="414.3" cy="58.8" r="2.0" fill="#fff" style="animation-delay:0.48s"/>
+<circle class="st" cx="37.3" cy="190.6" r="1.5" fill="#fff" style="animation-delay:0.44s"/>
+<circle class="st" cx="650.9" cy="13.2" r="1.5" fill="#fff" style="animation-delay:2.94s"/>
+<text class="ft" x="108" y="450" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="20" fill="#ffe8c8" style="animation-duration:19.6s;animation-delay:-10.1s">이등병의 편지</text>
+<text class="ft" x="302" y="450" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#ffe8c8" style="animation-duration:16.8s;animation-delay:-9.0s">바람이 불어오는 곳</text>
+<text class="ft" x="480" y="450" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#ffe8c8" style="animation-duration:16.6s;animation-delay:-10.2s">거리에서</text>
+<text class="ft" x="671" y="450" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#ffe8c8" style="animation-duration:20.1s;animation-delay:-16.2s">사랑했지만</text>
+<text class="ft" x="864" y="450" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#ffe8c8" style="animation-duration:19.9s;animation-delay:-4.0s">그날들</text>
+<text class="ft" x="1024" y="450" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#ffe8c8" style="animation-duration:19.8s;animation-delay:-15.7s">변해가네</text>
+<text class="ft" x="73" y="450" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#ffe8c8" style="animation-duration:15.5s;animation-delay:-14.9s">먼지가 되어</text>
+<text class="ft" x="260" y="450" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="20" fill="#ffe8c8" style="animation-duration:21.5s;animation-delay:-20.5s">나의 노래</text>
+<text class="ft" x="443" y="450" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#ffe8c8" style="animation-duration:15.8s;animation-delay:-7.4s">내 사람이여</text>
+<text class="ft" x="630" y="450" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#ffe8c8" style="animation-duration:17.9s;animation-delay:-15.0s">불행아</text>
+<text class="ft" x="833" y="450" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#ffe8c8" style="animation-duration:19.2s;animation-delay:-1.6s">그루터기</text>
+<text class="ft" x="1039" y="450" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#ffe8c8" style="animation-duration:21.3s;animation-delay:-16.0s">혼자 남은 밤</text>
+<text class="ft" x="73" y="450" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#ffe8c8" style="animation-duration:15.4s;animation-delay:-5.1s">잊혀지는 것</text>
+<text class="ft" x="292" y="450" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="20" fill="#ffe8c8" style="animation-duration:21.8s;animation-delay:-10.1s">두 바퀴로 가는 자동차</text>
+<text class="ft" x="477" y="450" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#ffe8c8" style="animation-duration:14.7s;animation-delay:-2.5s">부치지 않은 편지</text>
+<text class="ft" x="611" y="450" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="20" fill="#ffe8c8" style="animation-duration:15.2s;animation-delay:-12.3s">그녀가 처음 울던 날</text>
+<text class="ft" x="803" y="450" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="20" fill="#ffe8c8" style="animation-duration:20.6s;animation-delay:-13.5s">기대어 앉은 오후에는</text>
+<text class="ft" x="1012" y="450" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#ffe8c8" style="animation-duration:18.4s;animation-delay:-0.4s">사랑이라는 이유로</text>
+<text class="ft" x="102" y="450" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#ffe8c8" style="animation-duration:19.8s;animation-delay:-10.4s">잊어야 한다는 마음으로</text>
+<text class="ft" x="304" y="450" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#ffe8c8" style="animation-duration:17.5s;animation-delay:-14.4s">어느 60대 노부부 이야기</text>
+<text class="ft" x="429" y="450" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="20" fill="#ffe8c8" style="animation-duration:16.0s;animation-delay:-8.0s">너무 아픈 사랑은 사랑이 아니었음을</text>
+<path d="M0 360 Q200 320 420 350 T860 340 T1200 330 V420 H0Z" fill="#2a1830" opacity=".85"/>
+<path d="M0 390 Q300 360 600 385 T1200 375 V420 H0Z" fill="#1a0f20"/>
+<g class="sc s1" filter="url(#sh)">
+<text x="600" y="150" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="40" font-weight="600" fill="#ffe8c8">SingQ의 두 번째 노래묶음</text>
+<text x="600" y="250" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="96" font-weight="800" fill="url(#gold)">김광석 노래모음</text>
+</g>
+<g class="sc s2" filter="url(#sh)">
+<text x="600" y="160" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="64" font-weight="800" fill="url(#gold)">21곡 · 영상 26개</text>
+<text x="600" y="235" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="30" font-weight="500" fill="#fff">이등병의 편지 · 바람이 불어오는 곳 · 거리에서 · 그날들</text>
+<text x="600" y="285" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="30" font-weight="500" fill="#fff">사랑했지만 · 변해가네 · 어느 60대 노부부 이야기 …</text>
+</g>
+<g class="sc s3" filter="url(#sh)">
+<text x="600" y="150" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="44" font-weight="800" fill="url(#gold)">SingQ Songs에서 '김광석'을 눌러보세요!</text>
+<text x="600" y="225" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="30" font-weight="500" fill="#fff">곡목을 클릭만 하면 노래 잔치상이 차려집니다</text>
+<text x="600" y="290" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="26" font-weight="500" fill="#ffe8c8">Kim Kwang-seok collection — 21 songs, 26 videos, in SingQ Songs</text>
+</g>
+<rect width="1200" height="420" rx="28" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="3"/>
+</g></svg>
