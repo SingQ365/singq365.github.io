@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="SingQ의 네 번째 노래묶음, 송창식 노래모음! 22곡 · 영상 22개. SingQ Songs에서 '송창식'을 눌러보세요!">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b4fa8"/><stop offset=".6" stop-color="#2f8de0"/><stop offset="1" stop-color="#9fd3f5"/></linearGradient>
+<radialGradient id="sun" cx=".82" cy=".18" r=".35"><stop offset="0" stop-color="#fff7d6" stop-opacity=".9"/><stop offset="1" stop-color="#fff7d6" stop-opacity="0"/></radialGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#ffe08a"/></linearGradient>
+<filter id="sh" x="-10%" y="-30%" width="120%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#06264f" flood-opacity=".55"/></filter>
+<clipPath id="clip"><rect width="1200" height="420" rx="28"/></clipPath>
+</defs>
+<style>
+.sc{opacity:0;animation:sc 12s infinite;transform-box:fill-box;transform-origin:center}
+.s2{animation-delay:4s}.s3{animation-delay:8s}
+@keyframes sc{0%{opacity:0;transform:translateY(16px)}4%{opacity:1;transform:none}29%{opacity:1;transform:none}33.3%{opacity:0;transform:translateY(-12px)}100%{opacity:0}}
+.ft{animation:ft linear infinite;opacity:0}
+@keyframes ft{0%{transform:translateX(0);opacity:0}12%{opacity:.32}88%{opacity:.32}100%{transform:translateX(-1500px);opacity:0}}
+.cl{animation:cl linear infinite}
+@keyframes cl{from{transform:translateX(0)}to{transform:translateX(-1400px)}}
+@media (prefers-reduced-motion:reduce){.ft,.cl,.sc{animation:none}.s1{opacity:1}}
+</style>
+<g clip-path="url(#clip)">
+<rect width="1200" height="420" fill="url(#sky)"/>
+<rect width="1200" height="420" fill="url(#sun)"/>
+<g class="cl" style="animation-duration:64s;animation-delay:-32s"><g transform="translate(771.7268632965952 234.08422264498316) scale(0.9259550490698414)" fill="#fff" opacity=".55"><ellipse cx="0" cy="0" rx="60" ry="22"/><ellipse cx="-35" cy="6" rx="38" ry="16"/><ellipse cx="38" cy="5" rx="42" ry="17"/><ellipse cx="5" cy="-14" rx="34" ry="20"/></g><g transform="translate(2171.726863296595 234.08422264498316) scale(0.9259550490698414)" fill="#fff" opacity=".55"><ellipse cx="0" cy="0" rx="60" ry="22"/><ellipse cx="-35" cy="6" rx="38" ry="16"/><ellipse cx="38" cy="5" rx="42" ry="17"/><ellipse cx="5" cy="-14" rx="34" ry="20"/></g></g>
+<g class="cl" style="animation-duration:68s;animation-delay:-54s"><g transform="translate(321.5924126258519 147.50081419877915) scale(1.0409179041517613)" fill="#fff" opacity=".55"><ellipse cx="0" cy="0" rx="60" ry="22"/><ellipse cx="-35" cy="6" rx="38" ry="16"/><ellipse cx="38" cy="5" rx="42" ry="17"/><ellipse cx="5" cy="-14" rx="34" ry="20"/></g><g transform="translate(1721.592412625852 147.50081419877915) scale(1.0409179041517613)" fill="#fff" opacity=".55"><ellipse cx="0" cy="0" rx="60" ry="22"/><ellipse cx="-35" cy="6" rx="38" ry="16"/><ellipse cx="38" cy="5" rx="42" ry="17"/><ellipse cx="5" cy="-14" rx="34" ry="20"/></g></g>
+<g class="cl" style="animation-duration:53s;animation-delay:-37s"><g transform="translate(464.0815151494306 59.04081287328627) scale(1.1667511740570244)" fill="#fff" opacity=".55"><ellipse cx="0" cy="0" rx="60" ry="22"/><ellipse cx="-35" cy="6" rx="38" ry="16"/><ellipse cx="38" cy="5" rx="42" ry="17"/><ellipse cx="5" cy="-14" rx="34" ry="20"/></g><g transform="translate(1864.0815151494305 59.04081287328627) scale(1.1667511740570244)" fill="#fff" opacity=".55"><ellipse cx="0" cy="0" rx="60" ry="22"/><ellipse cx="-35" cy="6" rx="38" ry="16"/><ellipse cx="38" cy="5" rx="42" ry="17"/><ellipse cx="5" cy="-14" rx="34" ry="20"/></g></g>
+<g class="cl" style="animation-duration:51s;animation-delay:-32s"><g transform="translate(1278.632104958534 242.599134036369) scale(1.0577457734736884)" fill="#fff" opacity=".55"><ellipse cx="0" cy="0" rx="60" ry="22"/><ellipse cx="-35" cy="6" rx="38" ry="16"/><ellipse cx="38" cy="5" rx="42" ry="17"/><ellipse cx="5" cy="-14" rx="34" ry="20"/></g><g transform="translate(2678.632104958534 242.599134036369) scale(1.0577457734736884)" fill="#fff" opacity=".55"><ellipse cx="0" cy="0" rx="60" ry="22"/><ellipse cx="-35" cy="6" rx="38" ry="16"/><ellipse cx="38" cy="5" rx="42" ry="17"/><ellipse cx="5" cy="-14" rx="34" ry="20"/></g></g>
+<g class="cl" style="animation-duration:55s;animation-delay:-10s"><g transform="translate(118.0008843395259 150.96006589580054) scale(0.6416857736181985)" fill="#fff" opacity=".55"><ellipse cx="0" cy="0" rx="60" ry="22"/><ellipse cx="-35" cy="6" rx="38" ry="16"/><ellipse cx="38" cy="5" rx="42" ry="17"/><ellipse cx="5" cy="-14" rx="34" ry="20"/></g><g transform="translate(1518.0008843395258 150.96006589580054) scale(0.6416857736181985)" fill="#fff" opacity=".55"><ellipse cx="0" cy="0" rx="60" ry="22"/><ellipse cx="-35" cy="6" rx="38" ry="16"/><ellipse cx="38" cy="5" rx="42" ry="17"/><ellipse cx="5" cy="-14" rx="34" ry="20"/></g></g>
+<g class="cl" style="animation-duration:57s;animation-delay:-48s"><g transform="translate(136.09910706974628 137.42623685688974) scale(0.9083717816596597)" fill="#fff" opacity=".55"><ellipse cx="0" cy="0" rx="60" ry="22"/><ellipse cx="-35" cy="6" rx="38" ry="16"/><ellipse cx="38" cy="5" rx="42" ry="17"/><ellipse cx="5" cy="-14" rx="34" ry="20"/></g><g transform="translate(1536.0991070697462 137.42623685688974) scale(0.9083717816596597)" fill="#fff" opacity=".55"><ellipse cx="0" cy="0" rx="60" ry="22"/><ellipse cx="-35" cy="6" rx="38" ry="16"/><ellipse cx="38" cy="5" rx="42" ry="17"/><ellipse cx="5" cy="-14" rx="34" ry="20"/></g></g>
+<text class="ft" x="1220" y="61" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="20" fill="#ffffff" style="animation-duration:27.2s;animation-delay:-0.1s">푸르른 날</text>
+<text class="ft" x="1220" y="110" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="20" fill="#ffffff" style="animation-duration:22.8s;animation-delay:-22.8s">선운사</text>
+<text class="ft" x="1220" y="154" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#ffffff" style="animation-duration:32.0s;animation-delay:-8.1s">사랑이야</text>
+<text class="ft" x="1220" y="218" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="20" fill="#ffffff" style="animation-duration:29.6s;animation-delay:-0.9s">우리는</text>
+<text class="ft" x="1220" y="255" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="20" fill="#ffffff" style="animation-duration:27.6s;animation-delay:-3.0s">가나다라</text>
+<text class="ft" x="1220" y="304" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#ffffff" style="animation-duration:24.9s;animation-delay:-21.1s">담배 가게 아가씨</text>
+<text class="ft" x="1220" y="348" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#ffffff" style="animation-duration:22.0s;animation-delay:-10.3s">참새의 하루</text>
+<text class="ft" x="1220" y="64" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="20" fill="#ffffff" style="animation-duration:31.8s;animation-delay:-2.3s">피리 부는 사나이</text>
+<text class="ft" x="1220" y="110" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="20" fill="#ffffff" style="animation-duration:28.3s;animation-delay:-2.5s">맨 처음 고백</text>
+<text class="ft" x="1220" y="165" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#ffffff" style="animation-duration:25.3s;animation-delay:-3.4s">딩동댕 지난 여름</text>
+<text class="ft" x="1220" y="202" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#ffffff" style="animation-duration:29.1s;animation-delay:-13.5s">슬픈 얼굴 짓지 말아요</text>
+<text class="ft" x="1220" y="258" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="20" fill="#ffffff" style="animation-duration:26.9s;animation-delay:-13.7s">침묵을 듣는 이여</text>
+<text class="ft" x="1220" y="306" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="20" fill="#ffffff" style="animation-duration:31.9s;animation-delay:-20.5s">새는</text>
+<text class="ft" x="1220" y="355" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#ffffff" style="animation-duration:23.2s;animation-delay:-0.0s">당신은</text>
+<text class="ft" x="1220" y="61" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#ffffff" style="animation-duration:30.6s;animation-delay:-6.5s">애인</text>
+<text class="ft" x="1220" y="105" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#ffffff" style="animation-duration:25.9s;animation-delay:-25.7s">상아의 노래</text>
+<text class="ft" x="1220" y="160" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#ffffff" style="animation-duration:24.1s;animation-delay:-18.6s">그대 있음에</text>
+<text class="ft" x="1220" y="211" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="20" fill="#ffffff" style="animation-duration:25.3s;animation-delay:-1.9s">비와 나</text>
+<text class="ft" x="1220" y="259" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#ffffff" style="animation-duration:22.9s;animation-delay:-13.8s">철 지난 바닷가</text>
+<text class="ft" x="1220" y="316" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#ffffff" style="animation-duration:25.7s;animation-delay:-24.7s">십자가</text>
+<text class="ft" x="1220" y="346" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="20" fill="#ffffff" style="animation-duration:26.8s;animation-delay:-4.9s">밀양 머슴 아리랑</text>
+<text class="ft" x="1220" y="59" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#ffffff" style="animation-duration:23.5s;animation-delay:-5.9s">에이야 홍 술래잡기</text>
+<path d="M0 370 Q250 330 520 360 T1000 345 T1200 350 V420 H0Z" fill="#3f8f4a"/>
+<path d="M0 395 Q320 368 640 392 T1200 385 V420 H0Z" fill="#2c6e36"/>
+<g class="sc s1" filter="url(#sh)">
+<text x="600" y="150" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="40" font-weight="600" fill="#ffffff">SingQ의 네 번째 노래묶음</text>
+<text x="600" y="250" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="96" font-weight="800" fill="url(#gold)">송창식 노래모음</text>
+</g>
+<g class="sc s2" filter="url(#sh)">
+<text x="600" y="160" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="64" font-weight="800" fill="url(#gold)">22곡 · 영상 22개</text>
+<text x="600" y="235" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="30" font-weight="500" fill="#fff">푸르른 날 · 선운사 · 사랑이야 · 우리는 · 가나다라</text>
+<text x="600" y="285" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="30" font-weight="500" fill="#fff">담배 가게 아가씨 · 피리 부는 사나이 · 맨 처음 고백 …</text>
+</g>
+<g class="sc s3" filter="url(#sh)">
+<text x="600" y="150" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="44" font-weight="800" fill="url(#gold)">SingQ Songs에서 '송창식'을 눌러보세요!</text>
+<text x="600" y="225" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="30" font-weight="500" fill="#fff">곡목을 클릭만 하면 노래 잔치상이 차려집니다</text>
+<text x="600" y="290" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="26" font-weight="500" fill="#ffffff">Song Chang-sik collection — 22 songs, 22 videos, in SingQ Songs</text>
+</g>
+<rect width="1200" height="420" rx="28" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="3"/>
+</g></svg>
