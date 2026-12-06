@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="정태춘 노래모음이 나왔어요! 정태춘 노래 13곡. 지금 SingQ Songs에서 '정태춘'을 눌러보세요!">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f2a3a"/><stop offset=".55" stop-color="#2f5d6b"/><stop offset="1" stop-color="#9fbfb8"/></linearGradient>
+<radialGradient id="dawn" cx=".72" cy=".78" r=".5"><stop offset="0" stop-color="#ffe3b0" stop-opacity=".55"/><stop offset="1" stop-color="#ffe3b0" stop-opacity="0"/></radialGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffbe9"/><stop offset="1" stop-color="#ffd27a"/></linearGradient>
+<linearGradient id="mist" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<filter id="sh" x="-10%" y="-30%" width="120%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#06141c" flood-opacity=".6"/></filter>
+<clipPath id="clip"><rect width="1200" height="420" rx="28"/></clipPath>
+</defs>
+<style>
+.sc{opacity:0;animation:sc 12s infinite;transform-box:fill-box;transform-origin:center}
+.s2{animation-delay:4s}.s3{animation-delay:8s}
+@keyframes sc{0%{opacity:0;transform:translateY(16px)}4%{opacity:1;transform:none}29%{opacity:1;transform:none}33.3%{opacity:0;transform:translateY(-12px)}100%{opacity:0}}
+.ft{animation:ft linear infinite;opacity:0}
+@keyframes ft{0%{transform:translateY(0);opacity:0}15%{opacity:.3}85%{opacity:.3}100%{transform:translateY(-470px);opacity:0}}
+.ms{animation:ms 18s ease-in-out infinite alternate}
+@keyframes ms{0%{transform:translateX(-120px)}100%{transform:translateX(120px)}}
+.bt{animation:bt 6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes bt{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-3px) rotate(1deg)}}
+.wv{animation:wv 4s ease-in-out infinite;transform-box:fill-box}
+@keyframes wv{0%,100%{opacity:.15}50%{opacity:.45}}
+@media (prefers-reduced-motion:reduce){.ft,.ms,.bt,.wv{animation:none}.sc{animation:none}.s1{opacity:1}}
+</style>
+<g clip-path="url(#clip)">
+<rect width="1200" height="420" fill="url(#bg)"/>
+<rect width="1200" height="420" fill="url(#dawn)"/>
+<path d="M0 250 Q120 190 260 230 T520 215 T800 235 T1050 205 T1200 225 V420 H0Z" fill="#1f4450" opacity=".75"/>
+<path d="M0 285 Q180 245 380 275 T760 268 T1200 262 V420 H0Z" fill="#173640" opacity=".9"/>
+<text class="ft" x="60" y="450" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#e6f4ef" style="animation-duration:17.3s;animation-delay:-0.8s">떠나가는 배</text>
+<text class="ft" x="272" y="450" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#e6f4ef" style="animation-duration:15.2s;animation-delay:-8.9s">촛불</text>
+<text class="ft" x="458" y="450" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#e6f4ef" style="animation-duration:16.0s;animation-delay:-1.4s">시인의 마을</text>
+<text class="ft" x="606" y="450" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#e6f4ef" style="animation-duration:16.2s;animation-delay:-8.9s">북한강에서</text>
+<text class="ft" x="763" y="450" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#e6f4ef" style="animation-duration:15.4s;animation-delay:-3.4s">사랑하는 이에게</text>
+<text class="ft" x="980" y="450" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#e6f4ef" style="animation-duration:21.1s;animation-delay:-12.2s">애고, 도솔천아</text>
+<text class="ft" x="1115" y="450" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#e6f4ef" style="animation-duration:21.3s;animation-delay:-1.0s">양단 몇 마름</text>
+<text class="ft" x="94" y="450" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#e6f4ef" style="animation-duration:16.5s;animation-delay:-2.4s">탁발승의 새벽노래</text>
+<text class="ft" x="227" y="450" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#e6f4ef" style="animation-duration:16.7s;animation-delay:-13.6s">서해에서</text>
+<text class="ft" x="411" y="450" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#e6f4ef" style="animation-duration:18.6s;animation-delay:-11.9s">저 들에 불을 놓아</text>
+<text class="ft" x="603" y="450" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#e6f4ef" style="animation-duration:18.3s;animation-delay:-1.1s">정동진</text>
+<text class="ft" x="763" y="450" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#e6f4ef" style="animation-duration:15.9s;animation-delay:-10.8s">정동진 3</text>
+<text class="ft" x="967" y="450" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="20" fill="#e6f4ef" style="animation-duration:17.8s;animation-delay:-16.4s">동방명주 배를 타고</text>
+<rect class="ms" x="-200" y="250" width="1600" height="60" fill="url(#mist)"/>
+<rect x="0" y="315" width="1200" height="105" fill="#0f2730"/>
+<rect class="wv" x="740" y="363" width="71" height="2" rx="1" fill="#cfe7e0" style="animation-delay:3.18s"/>
+<rect class="wv" x="499" y="335" width="113" height="2" rx="1" fill="#cfe7e0" style="animation-delay:1.2s"/>
+<rect class="wv" x="1013" y="368" width="133" height="2" rx="1" fill="#cfe7e0" style="animation-delay:1.8s"/>
+<rect class="wv" x="149" y="340" width="105" height="2" rx="1" fill="#cfe7e0" style="animation-delay:1.67s"/>
+<rect class="wv" x="700" y="344" width="102" height="2" rx="1" fill="#cfe7e0" style="animation-delay:1.69s"/>
+<rect class="wv" x="158" y="396" width="113" height="2" rx="1" fill="#cfe7e0" style="animation-delay:3.16s"/>
+<rect class="wv" x="642" y="368" width="128" height="2" rx="1" fill="#cfe7e0" style="animation-delay:1.4s"/>
+<rect class="wv" x="1017" y="399" width="98" height="2" rx="1" fill="#cfe7e0" style="animation-delay:0.28s"/>
+<rect class="wv" x="191" y="359" width="100" height="2" rx="1" fill="#cfe7e0" style="animation-delay:2.79s"/>
+<rect class="wv" x="133" y="332" width="133" height="2" rx="1" fill="#cfe7e0" style="animation-delay:2.81s"/>
+<rect class="wv" x="912" y="361" width="131" height="2" rx="1" fill="#cfe7e0" style="animation-delay:1.54s"/>
+<rect class="wv" x="710" y="327" width="99" height="2" rx="1" fill="#cfe7e0" style="animation-delay:1.42s"/>
+<rect class="wv" x="239" y="388" width="47" height="2" rx="1" fill="#cfe7e0" style="animation-delay:0.87s"/>
+<rect class="wv" x="588" y="341" width="134" height="2" rx="1" fill="#cfe7e0" style="animation-delay:0.99s"/>
+<g class="bt"><path d="M928 330 L1000 330 L988 342 L940 342 Z" fill="#071a20"/><path d="M962 330 L962 296" stroke="#071a20" stroke-width="2"/><path d="M963 298 L985 326 L963 326 Z" fill="#e8efe9" opacity=".85"/></g>
+<g class="sc s1" filter="url(#sh)"><text x="600" y="150" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="40" font-weight="600" fill="#e6f4ef">SingQ의 세 번째 노래묶음</text><text x="600" y="250" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="96" font-weight="800" fill="url(#gold)">정태춘 노래모음</text></g>
+<g class="sc s2" filter="url(#sh)"><text x="600" y="160" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="64" font-weight="800" fill="url(#gold)">13곡</text><text x="600" y="235" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="30" font-weight="500" fill="#fff">떠나가는 배 · 촛불 · 시인의 마을 · 북한강에서</text><text x="600" y="285" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="30" font-weight="500" fill="#fff">사랑하는 이에게 · 애고, 도솔천아 · 서해에서 …</text></g>
+<g class="sc s3" filter="url(#sh)"><text x="600" y="150" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="44" font-weight="800" fill="url(#gold)">SingQ Songs에서 '정태춘'을 눌러보세요!</text><text x="600" y="225" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="30" font-weight="500" fill="#fff">곡목을 클릭만 하면 노래 잔치상이 차려집니다</text><text x="600" y="290" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="26" font-weight="500" fill="#e6f4ef">Jung Tae-chun collection — 13 songs, in SingQ Songs</text></g>
+<rect width="1200" height="420" rx="28" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="3"/>
+</g></svg>
