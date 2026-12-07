@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="SingQ의 네 번째 노래묶음, 송창식 노래모음! 22곡 · 영상 22개. SingQ Songs에서 '송창식'을 눌러보세요!">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="SingQ의 네 번째 노래묶음, 송창식 노래모음! 36곡 · 영상 36개. SingQ Songs에서 '송창식'을 눌러보세요!">
 <defs>
 <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b4fa8"/><stop offset=".6" stop-color="#2f8de0"/><stop offset="1" stop-color="#9fd3f5"/></linearGradient>
 <radialGradient id="sun" cx=".82" cy=".18" r=".35"><stop offset="0" stop-color="#fff7d6" stop-opacity=".9"/><stop offset="1" stop-color="#fff7d6" stop-opacity="0"/></radialGradient>
@@ -47,6 +47,20 @@
 <text class="ft" x="1220" y="316" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#ffffff" style="animation-duration:25.7s;animation-delay:-24.7s">십자가</text>
 <text class="ft" x="1220" y="346" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="20" fill="#ffffff" style="animation-duration:26.8s;animation-delay:-4.9s">밀양 머슴 아리랑</text>
 <text class="ft" x="1220" y="59" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#ffffff" style="animation-duration:23.5s;animation-delay:-5.9s">에이야 홍 술래잡기</text>
+<text class="ft" x="1220" y="86" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#ffffff" style="animation-duration:22.2s;animation-delay:-6.8s">고래사냥</text>
+<text class="ft" x="1220" y="139" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#ffffff" style="animation-duration:25.6s;animation-delay:-18.6s">왜 불러</text>
+<text class="ft" x="1220" y="185" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="20" fill="#ffffff" style="animation-duration:22.1s;animation-delay:-13.7s">한번쯤</text>
+<text class="ft" x="1220" y="227" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#ffffff" style="animation-duration:22.9s;animation-delay:-16.2s">하얀 손수건</text>
+<text class="ft" x="1220" y="290" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#ffffff" style="animation-duration:27.1s;animation-delay:-19.9s">밤눈</text>
+<text class="ft" x="1220" y="338" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#ffffff" style="animation-duration:24.1s;animation-delay:-0.8s">창밖에는 비 오고요</text>
+<text class="ft" x="1220" y="378" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#ffffff" style="animation-duration:23.7s;animation-delay:-5.1s">내 나라 내 겨레</text>
+<text class="ft" x="1220" y="88" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#ffffff" style="animation-duration:29.6s;animation-delay:-10.9s">나의 기타 이야기</text>
+<text class="ft" x="1220" y="136" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#ffffff" style="animation-duration:31.7s;animation-delay:-18.2s">가위 바위 보</text>
+<text class="ft" x="1220" y="192" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#ffffff" style="animation-duration:29.2s;animation-delay:-17.2s">나그네</text>
+<text class="ft" x="1220" y="241" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#ffffff" style="animation-duration:28.4s;animation-delay:-5.2s">비의 나그네</text>
+<text class="ft" x="1220" y="282" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#ffffff" style="animation-duration:25.2s;animation-delay:-20.6s">꽃, 새, 눈물</text>
+<text class="ft" x="1220" y="333" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#ffffff" style="animation-duration:23.1s;animation-delay:-2.3s">꽃보다 귀한 여인</text>
+<text class="ft" x="1220" y="368" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#ffffff" style="animation-duration:24.8s;animation-delay:-14.2s">사랑</text>
 <path d="M0 370 Q250 330 520 360 T1000 345 T1200 350 V420 H0Z" fill="#3f8f4a"/>
 <path d="M0 395 Q320 368 640 392 T1200 385 V420 H0Z" fill="#2c6e36"/>
 <g class="sc s1" filter="url(#sh)">
@@ -54,14 +68,14 @@
 <text x="600" y="250" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="96" font-weight="800" fill="url(#gold)">송창식 노래모음</text>
 </g>
 <g class="sc s2" filter="url(#sh)">
-<text x="600" y="160" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="64" font-weight="800" fill="url(#gold)">22곡 · 영상 22개</text>
-<text x="600" y="235" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="30" font-weight="500" fill="#fff">푸르른 날 · 선운사 · 사랑이야 · 우리는 · 가나다라</text>
-<text x="600" y="285" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="30" font-weight="500" fill="#fff">담배 가게 아가씨 · 피리 부는 사나이 · 맨 처음 고백 …</text>
+<text x="600" y="160" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="64" font-weight="800" fill="url(#gold)">36곡 · 영상 36개</text>
+<text x="600" y="235" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="30" font-weight="500" fill="#fff">고래사냥 · 왜 불러 · 푸르른 날 · 선운사 · 사랑이야 · 우리는</text>
+<text x="600" y="285" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="30" font-weight="500" fill="#fff">담배 가게 아가씨 · 한번쯤 · 하얀 손수건 · 밤눈 · 가나다라 …</text>
 </g>
 <g class="sc s3" filter="url(#sh)">
 <text x="600" y="150" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="44" font-weight="800" fill="url(#gold)">SingQ Songs에서 '송창식'을 눌러보세요!</text>
 <text x="600" y="225" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="30" font-weight="500" fill="#fff">곡목을 클릭만 하면 노래 잔치상이 차려집니다</text>
-<text x="600" y="290" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="26" font-weight="500" fill="#ffffff">Song Chang-sik collection — 22 songs, 22 videos, in SingQ Songs</text>
+<text x="600" y="290" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="26" font-weight="500" fill="#ffffff">Song Chang-sik collection — 36 songs, 36 videos, in SingQ Songs</text>
 </g>
 <rect width="1200" height="420" rx="28" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="3"/>
 </g></svg>
