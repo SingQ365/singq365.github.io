@@ -1,0 +1,234 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="SingQ의 여섯 번째 노래묶음, 이문세 노래모음! 14곡 · 영상 17개. SingQ Songs에서 '이문세'를 눌러보세요!">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f1630"/><stop offset=".55" stop-color="#2a3560"/><stop offset="1" stop-color="#4a4a6e"/></linearGradient>
+<radialGradient id="lamp" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffe2a0" stop-opacity=".75"/><stop offset="1" stop-color="#ffe2a0" stop-opacity="0"/></radialGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#ffd27a"/></linearGradient>
+<filter id="sh" x="-10%" y="-30%" width="120%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#05081a" flood-opacity=".65"/></filter>
+<clipPath id="clip"><rect width="1200" height="420" rx="28"/></clipPath>
+</defs>
+<style>
+.sc{opacity:0;animation:sc 12s infinite;transform-box:fill-box;transform-origin:center}
+.s2{animation-delay:4s}.s3{animation-delay:8s}
+@keyframes sc{0%{opacity:0;transform:translateY(16px)}4%{opacity:1;transform:none}29%{opacity:1;transform:none}33.3%{opacity:0;transform:translateY(-12px)}100%{opacity:0}}
+.ft{animation:ft linear infinite;opacity:0}
+@keyframes ft{0%{transform:translateX(0);opacity:0}12%{opacity:.3}88%{opacity:.3}100%{transform:translateX(-1500px);opacity:0}}
+.rn{animation:rn linear infinite}
+@keyframes rn{from{transform:translate(0,-440px)}to{transform:translate(-60px,0)}}
+.lf{animation:lf ease-in-out infinite;opacity:0}
+@keyframes lf{0%{transform:translate(0,0) rotate(0);opacity:0}10%{opacity:.9}90%{opacity:.9}100%{transform:translate(-120px,300px) rotate(240deg);opacity:0}}
+@media (prefers-reduced-motion:reduce){.ft,.rn,.sc,.lf{animation:none}.s1{opacity:1}}
+</style>
+<g clip-path="url(#clip)">
+<rect width="1200" height="420" fill="url(#sky)"/>
+<text class="ft" x="1220" y="52" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#ffffff" style="animation-duration:22.2s;animation-delay:-7.3s">광화문 연가</text>
+<text class="ft" x="1220" y="96" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="20" fill="#ffffff" style="animation-duration:23.3s;animation-delay:-0.9s">옛사랑</text>
+<text class="ft" x="1220" y="140" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="20" fill="#ffffff" style="animation-duration:25.7s;animation-delay:-19.5s">가로수 그늘 아래 서면</text>
+<text class="ft" x="1220" y="184" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#ffffff" style="animation-duration:23.5s;animation-delay:-13.9s">사랑이 지나가면</text>
+<text class="ft" x="1220" y="228" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="20" fill="#ffffff" style="animation-duration:29.8s;animation-delay:-17.3s">소녀</text>
+<text class="ft" x="1220" y="62" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#ffffff" style="animation-duration:25.4s;animation-delay:-8.5s">깊은 밤을 날아서</text>
+<text class="ft" x="1220" y="108" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#ffffff" style="animation-duration:31.3s;animation-delay:-26.2s">그녀의 웃음소리뿐</text>
+<text class="ft" x="1220" y="150" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#ffffff" style="animation-duration:31.2s;animation-delay:-13.7s">난 아직 모르잖아요</text>
+<text class="ft" x="1220" y="196" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#ffffff" style="animation-duration:25.7s;animation-delay:-5.8s">가을이 오면</text>
+<text class="ft" x="1220" y="240" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="20" fill="#ffffff" style="animation-duration:27.3s;animation-delay:-6.8s">기억이란 사랑보다</text>
+<text class="ft" x="1220" y="74" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="20" fill="#ffffff" style="animation-duration:26.4s;animation-delay:-20.8s">나는 행복한 사람</text>
+<text class="ft" x="1220" y="118" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#ffffff" style="animation-duration:27.2s;animation-delay:-21.8s">붉은 노을</text>
+<text class="ft" x="1220" y="164" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="20" fill="#ffffff" style="animation-duration:22.7s;animation-delay:-9.2s">빗속에서</text>
+<text class="ft" x="1220" y="210" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="20" fill="#ffffff" style="animation-duration:22.9s;animation-delay:-13.5s">휘파람</text>
+<rect y="300" width="1200" height="40" fill="#5b5560"/>
+<rect x="-43" y="301" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="1" y="301" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="45" y="301" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="89" y="301" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="133" y="301" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="177" y="301" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="221" y="301" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="265" y="301" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="309" y="301" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="353" y="301" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="397" y="301" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="441" y="301" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="485" y="301" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="529" y="301" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="573" y="301" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="617" y="301" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="661" y="301" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="705" y="301" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="749" y="301" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="793" y="301" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="837" y="301" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="881" y="301" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="925" y="301" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="969" y="301" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="1013" y="301" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="1057" y="301" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="1101" y="301" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="1145" y="301" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="1189" y="301" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="1233" y="301" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="-21" y="314" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="23" y="314" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="67" y="314" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="111" y="314" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="155" y="314" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="199" y="314" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="243" y="314" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="287" y="314" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="331" y="314" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="375" y="314" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="419" y="314" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="463" y="314" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="507" y="314" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="551" y="314" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="595" y="314" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="639" y="314" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="683" y="314" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="727" y="314" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="771" y="314" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="815" y="314" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="859" y="314" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="903" y="314" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="947" y="314" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="991" y="314" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="1035" y="314" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="1079" y="314" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="1123" y="314" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="1167" y="314" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="1211" y="314" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="-43" y="327" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="1" y="327" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="45" y="327" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="89" y="327" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="133" y="327" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="177" y="327" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="221" y="327" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="265" y="327" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="309" y="327" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="353" y="327" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="397" y="327" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="441" y="327" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="485" y="327" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="529" y="327" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="573" y="327" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="617" y="327" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="661" y="327" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="705" y="327" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="749" y="327" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="793" y="327" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="837" y="327" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="881" y="327" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="925" y="327" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="969" y="327" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="1013" y="327" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="1057" y="327" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="1101" y="327" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="1145" y="327" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="1189" y="327" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<rect x="1233" y="327" width="42" height="11" rx="2" fill="#6e6872" opacity=".9"/>
+<path d="M0 300 L1200 300 L1200 288 Q600 276 0 288Z" fill="#3a3340"/>
+<rect y="340" width="1200" height="80" fill="#22243a"/>
+<circle cx="180" cy="206" r="90" fill="url(#lamp)"/><rect x="177" y="210" width="6" height="130" fill="#1a1a26"/><rect x="170" y="196" width="20" height="16" rx="3" fill="#ffe2a0"/>
+<ellipse cx="180" cy="370" rx="60" ry="8" fill="#ffe2a0" opacity=".32"/>
+<circle cx="520" cy="206" r="90" fill="url(#lamp)"/><rect x="517" y="210" width="6" height="130" fill="#1a1a26"/><rect x="510" y="196" width="20" height="16" rx="3" fill="#ffe2a0"/>
+<ellipse cx="520" cy="370" rx="60" ry="8" fill="#ffe2a0" opacity=".32"/>
+<circle cx="860" cy="206" r="90" fill="url(#lamp)"/><rect x="857" y="210" width="6" height="130" fill="#1a1a26"/><rect x="850" y="196" width="20" height="16" rx="3" fill="#ffe2a0"/>
+<ellipse cx="860" cy="370" rx="60" ry="8" fill="#ffe2a0" opacity=".32"/>
+<path class="lf" d="M235 20 q8 -10 16 0 q-8 6 -8 14 q0 -8 -8 -14z" fill="#f2c14e" style="animation-duration:10.8s;animation-delay:-0.0s"/>
+<path class="lf" d="M634 20 q8 -10 16 0 q-8 6 -8 14 q0 -8 -8 -14z" fill="#f2c14e" style="animation-duration:9.6s;animation-delay:-7.2s"/>
+<path class="lf" d="M471 20 q8 -10 16 0 q-8 6 -8 14 q0 -8 -8 -14z" fill="#f2c14e" style="animation-duration:14.9s;animation-delay:-3.9s"/>
+<path class="lf" d="M466 20 q8 -10 16 0 q-8 6 -8 14 q0 -8 -8 -14z" fill="#f2c14e" style="animation-duration:13.9s;animation-delay:-10.9s"/>
+<path class="lf" d="M494 20 q8 -10 16 0 q-8 6 -8 14 q0 -8 -8 -14z" fill="#f2c14e" style="animation-duration:13.6s;animation-delay:-2.7s"/>
+<path class="lf" d="M982 20 q8 -10 16 0 q-8 6 -8 14 q0 -8 -8 -14z" fill="#f2c14e" style="animation-duration:15.8s;animation-delay:-4.9s"/>
+<path class="lf" d="M899 20 q8 -10 16 0 q-8 6 -8 14 q0 -8 -8 -14z" fill="#f2c14e" style="animation-duration:9.2s;animation-delay:-2.3s"/>
+<path class="lf" d="M373 20 q8 -10 16 0 q-8 6 -8 14 q0 -8 -8 -14z" fill="#f2c14e" style="animation-duration:14.8s;animation-delay:-3.7s"/>
+<path class="lf" d="M1058 20 q8 -10 16 0 q-8 6 -8 14 q0 -8 -8 -14z" fill="#f2c14e" style="animation-duration:12.4s;animation-delay:-10.3s"/>
+<path class="lf" d="M614 20 q8 -10 16 0 q-8 6 -8 14 q0 -8 -8 -14z" fill="#f2c14e" style="animation-duration:9.6s;animation-delay:-8.8s"/>
+<path class="lf" d="M765 20 q8 -10 16 0 q-8 6 -8 14 q0 -8 -8 -14z" fill="#f2c14e" style="animation-duration:13.2s;animation-delay:-5.1s"/>
+<path class="lf" d="M1114 20 q8 -10 16 0 q-8 6 -8 14 q0 -8 -8 -14z" fill="#f2c14e" style="animation-duration:13.8s;animation-delay:-5.2s"/>
+<path class="lf" d="M876 20 q8 -10 16 0 q-8 6 -8 14 q0 -8 -8 -14z" fill="#f2c14e" style="animation-duration:12.7s;animation-delay:-8.2s"/>
+<path class="lf" d="M476 20 q8 -10 16 0 q-8 6 -8 14 q0 -8 -8 -14z" fill="#f2c14e" style="animation-duration:13.5s;animation-delay:-0.0s"/>
+<g class="rn" style="animation-duration:1.34s;animation-delay:-1.25s"><line x1="452" y1="46" x2="446" y2="64" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.30s;animation-delay:-0.51s"><line x1="841" y1="436" x2="835" y2="454" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.72s;animation-delay:-1.45s"><line x1="384" y1="17" x2="378" y2="35" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.40s;animation-delay:-0.79s"><line x1="144" y1="248" x2="138" y2="266" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.31s;animation-delay:-1.20s"><line x1="347" y1="113" x2="341" y2="131" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.65s;animation-delay:-1.50s"><line x1="1021" y1="283" x2="1015" y2="301" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.73s;animation-delay:-0.80s"><line x1="509" y1="42" x2="503" y2="60" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.11s;animation-delay:-0.93s"><line x1="611" y1="253" x2="605" y2="271" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.49s;animation-delay:-0.05s"><line x1="1159" y1="321" x2="1153" y2="339" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.54s;animation-delay:-0.85s"><line x1="716" y1="125" x2="710" y2="143" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.46s;animation-delay:-1.45s"><line x1="560" y1="376" x2="554" y2="394" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.75s;animation-delay:-0.01s"><line x1="329" y1="140" x2="323" y2="158" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.35s;animation-delay:-0.83s"><line x1="253" y1="2" x2="247" y2="20" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.51s;animation-delay:-0.43s"><line x1="699" y1="32" x2="693" y2="50" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.52s;animation-delay:-0.74s"><line x1="524" y1="2" x2="518" y2="20" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.13s;animation-delay:-0.77s"><line x1="322" y1="137" x2="316" y2="155" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.61s;animation-delay:-0.31s"><line x1="156" y1="419" x2="150" y2="437" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.59s;animation-delay:-1.05s"><line x1="885" y1="350" x2="879" y2="368" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.51s;animation-delay:-0.61s"><line x1="582" y1="227" x2="576" y2="245" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.38s;animation-delay:-0.08s"><line x1="1054" y1="362" x2="1048" y2="380" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.11s;animation-delay:-0.23s"><line x1="355" y1="306" x2="349" y2="324" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.62s;animation-delay:-0.05s"><line x1="612" y1="28" x2="606" y2="46" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.75s;animation-delay:-0.05s"><line x1="709" y1="80" x2="703" y2="98" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.59s;animation-delay:-0.60s"><line x1="847" y1="339" x2="841" y2="357" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.57s;animation-delay:-0.57s"><line x1="1105" y1="163" x2="1099" y2="181" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.56s;animation-delay:-1.38s"><line x1="260" y1="235" x2="254" y2="253" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.28s;animation-delay:-0.91s"><line x1="880" y1="254" x2="874" y2="272" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.15s;animation-delay:-0.87s"><line x1="636" y1="176" x2="630" y2="194" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.20s;animation-delay:-0.80s"><line x1="417" y1="227" x2="411" y2="245" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.52s;animation-delay:-0.40s"><line x1="355" y1="15" x2="349" y2="33" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.20s;animation-delay:-0.05s"><line x1="103" y1="351" x2="97" y2="369" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.74s;animation-delay:-0.12s"><line x1="1218" y1="322" x2="1212" y2="340" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.62s;animation-delay:-0.76s"><line x1="932" y1="278" x2="926" y2="296" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.45s;animation-delay:-1.09s"><line x1="1201" y1="294" x2="1195" y2="312" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.21s;animation-delay:-0.71s"><line x1="1217" y1="45" x2="1211" y2="63" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.22s;animation-delay:-0.09s"><line x1="970" y1="306" x2="964" y2="324" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.23s;animation-delay:-0.38s"><line x1="260" y1="109" x2="254" y2="127" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.65s;animation-delay:-1.17s"><line x1="940" y1="79" x2="934" y2="97" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.48s;animation-delay:-0.57s"><line x1="971" y1="195" x2="965" y2="213" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.74s;animation-delay:-0.47s"><line x1="513" y1="325" x2="507" y2="343" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.22s;animation-delay:-1.05s"><line x1="1193" y1="72" x2="1187" y2="90" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.22s;animation-delay:-0.93s"><line x1="687" y1="122" x2="681" y2="140" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.15s;animation-delay:-0.54s"><line x1="307" y1="387" x2="301" y2="405" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.44s;animation-delay:-0.43s"><line x1="651" y1="90" x2="645" y2="108" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.79s;animation-delay:-0.87s"><line x1="960" y1="437" x2="954" y2="455" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.17s;animation-delay:-0.44s"><line x1="172" y1="364" x2="166" y2="382" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.29s;animation-delay:-0.27s"><line x1="522" y1="207" x2="516" y2="225" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.43s;animation-delay:-0.95s"><line x1="539" y1="196" x2="533" y2="214" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.48s;animation-delay:-0.59s"><line x1="291" y1="391" x2="285" y2="409" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.74s;animation-delay:-0.49s"><line x1="215" y1="103" x2="209" y2="121" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.51s;animation-delay:-0.26s"><line x1="481" y1="301" x2="475" y2="319" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.19s;animation-delay:-1.11s"><line x1="443" y1="392" x2="437" y2="410" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.14s;animation-delay:-0.60s"><line x1="915" y1="363" x2="909" y2="381" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.75s;animation-delay:-1.48s"><line x1="576" y1="212" x2="570" y2="230" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.73s;animation-delay:-0.61s"><line x1="738" y1="229" x2="732" y2="247" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.63s;animation-delay:-1.14s"><line x1="337" y1="211" x2="331" y2="229" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.16s;animation-delay:-0.28s"><line x1="1251" y1="82" x2="1245" y2="100" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.52s;animation-delay:-1.39s"><line x1="841" y1="190" x2="835" y2="208" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.75s;animation-delay:-1.64s"><line x1="191" y1="317" x2="185" y2="335" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.46s;animation-delay:-0.40s"><line x1="85" y1="228" x2="79" y2="246" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.50s;animation-delay:-0.08s"><line x1="637" y1="76" x2="631" y2="94" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.70s;animation-delay:-1.33s"><line x1="493" y1="132" x2="487" y2="150" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.21s;animation-delay:-1.03s"><line x1="245" y1="295" x2="239" y2="313" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.15s;animation-delay:-1.05s"><line x1="160" y1="300" x2="154" y2="318" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.22s;animation-delay:-0.02s"><line x1="312" y1="146" x2="306" y2="164" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.39s;animation-delay:-1.13s"><line x1="269" y1="367" x2="263" y2="385" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.25s;animation-delay:-0.78s"><line x1="245" y1="323" x2="239" y2="341" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.64s;animation-delay:-0.26s"><line x1="979" y1="159" x2="973" y2="177" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.31s;animation-delay:-0.66s"><line x1="51" y1="171" x2="45" y2="189" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="rn" style="animation-duration:1.37s;animation-delay:-0.28s"><line x1="743" y1="50" x2="737" y2="68" stroke="#cfd8ff" stroke-opacity=".35" stroke-width="1.4"/></g>
+<g class="sc s1" filter="url(#sh)">
+<text x="600" y="150" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="40" font-weight="600" fill="#ffffff">SingQ의 여섯 번째 노래묶음</text>
+<text x="600" y="250" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="96" font-weight="800" fill="url(#gold)">이문세 노래모음</text>
+</g>
+<g class="sc s2" filter="url(#sh)">
+<text x="600" y="160" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="64" font-weight="800" fill="url(#gold)">14곡 · 영상 17개</text>
+<text x="600" y="235" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="30" font-weight="500" fill="#fff">광화문 연가 · 옛사랑 · 사랑이 지나가면 · 가로수 그늘 아래 서면</text>
+<text x="600" y="285" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="30" font-weight="500" fill="#fff">소녀 · 붉은 노을 · 휘파람 · 빗속에서 · 가을이 오면 …</text>
+</g>
+<g class="sc s3" filter="url(#sh)">
+<text x="600" y="150" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="44" font-weight="800" fill="url(#gold)">SingQ Songs에서 '이문세'를 눌러보세요!</text>
+<text x="600" y="225" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="30" font-weight="500" fill="#fff">곡목을 클릭만 하면 노래 잔치상이 차려집니다</text>
+<text x="600" y="290" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="26" font-weight="500" fill="#ffffff">Lee Moon-sae collection — 14 songs, 17 videos, in SingQ Songs</text>
+</g>
+<rect width="1200" height="420" rx="28" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="3"/>
+</g></svg>
