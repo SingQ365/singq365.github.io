@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="SingQ의 일곱 번째 노래묶음, 변진섭 노래모음! 10곡 · 영상 15개. SingQ Songs에서 '변진섭'을 눌러보세요!">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b6fb6"/><stop offset=".55" stop-color="#8fb8e6"/><stop offset=".85" stop-color="#f6d7b0"/><stop offset="1" stop-color="#f3c494"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#ffe2a8"/></linearGradient>
+<filter id="sh" x="-10%" y="-30%" width="120%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1a2a4a" flood-opacity=".6"/></filter>
+<clipPath id="clip"><rect width="1200" height="420" rx="28"/></clipPath>
+</defs>
+<style>
+.sc{opacity:0;animation:sc 12s infinite;transform-box:fill-box;transform-origin:center}
+.s2{animation-delay:4s}.s3{animation-delay:8s}
+@keyframes sc{0%{opacity:0;transform:translateY(16px)}4%{opacity:1;transform:none}29%{opacity:1;transform:none}33.3%{opacity:0;transform:translateY(-12px)}100%{opacity:0}}
+.ft{animation:ft linear infinite;opacity:0}
+@keyframes ft{0%{transform:translateX(0);opacity:0}12%{opacity:.35}88%{opacity:.35}100%{transform:translateX(-1500px);opacity:0}}
+.cl{animation:cl linear infinite}
+@keyframes cl{from{transform:translateX(0)}to{transform:translateX(-1500px)}}
+.bd{animation:bd linear infinite}
+@keyframes bd{from{transform:translate(-200px,60px)}to{transform:translate(1450px,-90px)}}
+.wg{animation:wg .7s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
+@keyframes wg{from{transform:scaleY(1)}to{transform:scaleY(.45)}}
+@media (prefers-reduced-motion:reduce){.ft,.cl,.bd,.wg,.sc{animation:none}.s1{opacity:1}}
+</style>
+<g clip-path="url(#clip)">
+<rect width="1200" height="420" fill="url(#sky)"/>
+<g class="cl" style="animation-duration:61s;animation-delay:-50s"><g transform="translate(110 145) scale(0.74)" fill="#fff" opacity=".55"><ellipse cx="0" cy="0" rx="70" ry="22"/><ellipse cx="30" cy="-14" rx="40" ry="22"/><ellipse cx="-30" cy="-8" rx="34" ry="18"/></g></g>
+<g class="cl" style="animation-duration:98s;animation-delay:-36s"><g transform="translate(1235 58) scale(1.16)" fill="#fff" opacity=".55"><ellipse cx="0" cy="0" rx="70" ry="22"/><ellipse cx="30" cy="-14" rx="40" ry="22"/><ellipse cx="-30" cy="-8" rx="34" ry="18"/></g></g>
+<g class="cl" style="animation-duration:75s;animation-delay:-17s"><g transform="translate(853 170) scale(0.94)" fill="#fff" opacity=".55"><ellipse cx="0" cy="0" rx="70" ry="22"/><ellipse cx="30" cy="-14" rx="40" ry="22"/><ellipse cx="-30" cy="-8" rx="34" ry="18"/></g></g>
+<g class="cl" style="animation-duration:67s;animation-delay:-40s"><g transform="translate(321 75) scale(1.16)" fill="#fff" opacity=".55"><ellipse cx="0" cy="0" rx="70" ry="22"/><ellipse cx="30" cy="-14" rx="40" ry="22"/><ellipse cx="-30" cy="-8" rx="34" ry="18"/></g></g>
+<g class="cl" style="animation-duration:64s;animation-delay:-21s"><g transform="translate(1119 208) scale(1.22)" fill="#fff" opacity=".55"><ellipse cx="0" cy="0" rx="70" ry="22"/><ellipse cx="30" cy="-14" rx="40" ry="22"/><ellipse cx="-30" cy="-8" rx="34" ry="18"/></g></g>
+<g class="cl" style="animation-duration:98s;animation-delay:-62s"><g transform="translate(968 141) scale(0.82)" fill="#fff" opacity=".55"><ellipse cx="0" cy="0" rx="70" ry="22"/><ellipse cx="30" cy="-14" rx="40" ry="22"/><ellipse cx="-30" cy="-8" rx="34" ry="18"/></g></g>
+<text class="ft" x="1220" y="52" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#ffffff" style="animation-duration:29.6s;animation-delay:-10.5s">홀로 된다는 것</text>
+<text class="ft" x="1220" y="96" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#ffffff" style="animation-duration:24.8s;animation-delay:-2.2s">너에게로 또다시</text>
+<text class="ft" x="1220" y="140" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#ffffff" style="animation-duration:25.2s;animation-delay:-22.4s">희망사항</text>
+<text class="ft" x="1220" y="184" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#ffffff" style="animation-duration:25.7s;animation-delay:-13.3s">새들처럼</text>
+<text class="ft" x="1220" y="228" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#ffffff" style="animation-duration:31.0s;animation-delay:-23.1s">숙녀에게</text>
+<text class="ft" x="1220" y="62" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#ffffff" style="animation-duration:31.4s;animation-delay:-12.9s">로라</text>
+<text class="ft" x="1220" y="108" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="20" fill="#ffffff" style="animation-duration:22.7s;animation-delay:-17.8s">너무 늦었잖아요</text>
+<text class="ft" x="1220" y="150" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#ffffff" style="animation-duration:26.3s;animation-delay:-22.1s">그대 내게 다시</text>
+<text class="ft" x="1220" y="196" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="20" fill="#ffffff" style="animation-duration:28.9s;animation-delay:-10.2s">네게 줄 수 있는 건 오직 사랑뿐</text>
+<text class="ft" x="1220" y="240" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#ffffff" style="animation-duration:26.9s;animation-delay:-26.8s">우리의 사랑이 필요한거죠</text>
+<path d="M0 340 Q200 300 420 330 T860 320 T1200 330 V420 H0Z" fill="#6f8f6a"/><path d="M0 370 Q260 340 560 368 T1200 360 V420 H0Z" fill="#4f7050"/>
+<g class="bd" style="animation-duration:19.8s;animation-delay:-6.3s"><g transform="translate(0 170)"><path class="wg" style="animation-delay:-0.62s" d="M-10 28 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.65s" d="M16 14 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.35s" d="M42 0 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.17s" d="M68 14 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.27s" d="M94 28 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/></g></g>
+<g class="bd" style="animation-duration:23.8s;animation-delay:-5.9s"><g transform="translate(0 223)"><path class="wg" style="animation-delay:-0.69s" d="M-10 28 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.36s" d="M16 14 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.35s" d="M42 0 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.56s" d="M68 14 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.59s" d="M94 28 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/></g></g>
+<g class="bd" style="animation-duration:16.4s;animation-delay:-11.4s"><g transform="translate(0 155)"><path class="wg" style="animation-delay:-0.58s" d="M-10 28 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.65s" d="M16 14 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.40s" d="M42 0 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.23s" d="M68 14 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.31s" d="M94 28 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/></g></g>
+<g class="sc s1" filter="url(#sh)">
+<text x="600" y="150" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="40" font-weight="600" fill="#ffffff">SingQ의 일곱 번째 노래묶음</text>
+<text x="600" y="250" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="96" font-weight="800" fill="url(#gold)">변진섭 노래모음</text>
+</g>
+<g class="sc s2" filter="url(#sh)">
+<text x="600" y="160" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="64" font-weight="800" fill="url(#gold)">10곡 · 영상 15개</text>
+<text x="600" y="235" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="30" font-weight="500" fill="#fff">홀로 된다는 것 · 너에게로 또다시 · 희망사항 · 새들처럼</text>
+<text x="600" y="285" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="30" font-weight="500" fill="#fff">숙녀에게 · 로라 · 너무 늦었잖아요 · 그대 내게 다시 …</text>
+</g>
+<g class="sc s3" filter="url(#sh)">
+<text x="600" y="150" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="44" font-weight="800" fill="url(#gold)">SingQ Songs에서 '변진섭'을 눌러보세요!</text>
+<text x="600" y="225" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="30" font-weight="500" fill="#fff">곡목을 클릭만 하면 노래 잔치상이 차려집니다</text>
+<text x="600" y="290" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="26" font-weight="500" fill="#ffffff">Byun Jin-sub collection — 10 songs, 15 videos, in SingQ Songs</text>
+</g>
+<rect width="1200" height="420" rx="28" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="3"/>
+</g></svg>
