@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="SingQ의 노래묶음 셋, 조용필 · 김건모 · 신승훈 노래모음! 38곡을 더해 SingQ Songs는 이제 301곡.">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2f6b"/><stop offset=".5" stop-color="#7a5aa6"/><stop offset=".82" stop-color="#e98f8a"/><stop offset="1" stop-color="#f6c08a"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#ffe2a8"/></linearGradient>
+<filter id="sh" x="-10%" y="-30%" width="120%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1a2a4a" flood-opacity=".6"/></filter>
+<clipPath id="clip"><rect width="1200" height="420" rx="28"/></clipPath>
+</defs>
+<style>
+.sc{opacity:0;animation:sc 12s infinite;transform-box:fill-box;transform-origin:center}
+.s2{animation-delay:4s}.s3{animation-delay:8s}
+@keyframes sc{0%{opacity:0;transform:translateY(16px)}4%{opacity:1;transform:none}29%{opacity:1;transform:none}33.3%{opacity:0;transform:translateY(-12px)}100%{opacity:0}}
+.ft{animation:ft linear infinite;opacity:0}
+@keyframes ft{0%{transform:translateX(0);opacity:0}12%{opacity:.35}88%{opacity:.35}100%{transform:translateX(-1500px);opacity:0}}
+.cl{animation:cl linear infinite}
+@keyframes cl{from{transform:translateX(0)}to{transform:translateX(-1500px)}}
+.bd{animation:bd linear infinite}
+@keyframes bd{from{transform:translate(-200px,60px)}to{transform:translate(1450px,-90px)}}
+.wg{animation:wg .7s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
+@keyframes wg{from{transform:scaleY(1)}to{transform:scaleY(.45)}}
+@media (prefers-reduced-motion:reduce){.ft,.cl,.bd,.wg,.sc{animation:none}.s1{opacity:1}}
+</style>
+<g clip-path="url(#clip)">
+<rect width="1200" height="420" fill="url(#sky)"/>
+<g class="cl" style="animation-duration:73s;animation-delay:-73s"><g transform="translate(438 181) scale(1.03)" fill="#fff" opacity=".55"><ellipse cx="0" cy="0" rx="70" ry="22"/><ellipse cx="30" cy="-14" rx="40" ry="22"/><ellipse cx="-30" cy="-8" rx="34" ry="18"/></g></g>
+<g class="cl" style="animation-duration:78s;animation-delay:-30s"><g transform="translate(142 161) scale(0.78)" fill="#fff" opacity=".55"><ellipse cx="0" cy="0" rx="70" ry="22"/><ellipse cx="30" cy="-14" rx="40" ry="22"/><ellipse cx="-30" cy="-8" rx="34" ry="18"/></g></g>
+<g class="cl" style="animation-duration:73s;animation-delay:-34s"><g transform="translate(236 104) scale(1.23)" fill="#fff" opacity=".55"><ellipse cx="0" cy="0" rx="70" ry="22"/><ellipse cx="30" cy="-14" rx="40" ry="22"/><ellipse cx="-30" cy="-8" rx="34" ry="18"/></g></g>
+<g class="cl" style="animation-duration:92s;animation-delay:-12s"><g transform="translate(218 202) scale(0.82)" fill="#fff" opacity=".55"><ellipse cx="0" cy="0" rx="70" ry="22"/><ellipse cx="30" cy="-14" rx="40" ry="22"/><ellipse cx="-30" cy="-8" rx="34" ry="18"/></g></g>
+<g class="cl" style="animation-duration:97s;animation-delay:-13s"><g transform="translate(204 198) scale(0.90)" fill="#fff" opacity=".55"><ellipse cx="0" cy="0" rx="70" ry="22"/><ellipse cx="30" cy="-14" rx="40" ry="22"/><ellipse cx="-30" cy="-8" rx="34" ry="18"/></g></g>
+<g class="cl" style="animation-duration:66s;animation-delay:-35s"><g transform="translate(769 53) scale(0.94)" fill="#fff" opacity=".55"><ellipse cx="0" cy="0" rx="70" ry="22"/><ellipse cx="30" cy="-14" rx="40" ry="22"/><ellipse cx="-30" cy="-8" rx="34" ry="18"/></g></g>
+<text class="ft" x="1220" y="52" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#ffffff" style="animation-duration:22.8s;animation-delay:-10.8s">단발머리</text>
+<text class="ft" x="1220" y="96" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#ffffff" style="animation-duration:30.1s;animation-delay:-21.6s">창밖의 여자</text>
+<text class="ft" x="1220" y="140" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#ffffff" style="animation-duration:29.4s;animation-delay:-3.9s">모나리자</text>
+<text class="ft" x="1220" y="184" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#ffffff" style="animation-duration:28.3s;animation-delay:-15.8s">돌아와요 부산항에</text>
+<text class="ft" x="1220" y="228" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#ffffff" style="animation-duration:26.9s;animation-delay:-7.3s">서울의 달</text>
+<text class="ft" x="1220" y="62" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#ffffff" style="animation-duration:23.8s;animation-delay:-10.7s">잠 못 드는 밤 비는 내리고</text>
+<text class="ft" x="1220" y="108" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="20" fill="#ffffff" style="animation-duration:27.3s;animation-delay:-3.5s">아름다운 이별</text>
+<text class="ft" x="1220" y="150" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#ffffff" style="animation-duration:25.1s;animation-delay:-22.2s">보이지 않는 사랑</text>
+<text class="ft" x="1220" y="196" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#ffffff" style="animation-duration:27.2s;animation-delay:-14.8s">I Believe</text>
+<text class="ft" x="1220" y="240" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#ffffff" style="animation-duration:24.1s;animation-delay:-10.0s">그 후로 오랫동안</text>
+<text class="ft" x="1220" y="74" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#ffffff" style="animation-duration:24.8s;animation-delay:-1.3s">미소속에 비친 그대</text>
+<path d="M0 340 Q200 300 420 330 T860 320 T1200 330 V420 H0Z" fill="#4a4f80"/><path d="M0 370 Q260 340 560 368 T1200 360 V420 H0Z" fill="#33375f"/>
+<g class="bd" style="animation-duration:18.9s;animation-delay:-8.5s"><g transform="translate(0 185)"><path class="wg" style="animation-delay:-0.14s" d="M-10 28 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.33s" d="M16 14 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.28s" d="M42 0 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.52s" d="M68 14 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.07s" d="M94 28 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/></g></g>
+<g class="bd" style="animation-duration:19.6s;animation-delay:-16.9s"><g transform="translate(0 275)"><path class="wg" style="animation-delay:-0.18s" d="M-10 28 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.11s" d="M16 14 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.09s" d="M42 0 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.19s" d="M68 14 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.12s" d="M94 28 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/></g></g>
+<g class="bd" style="animation-duration:21.8s;animation-delay:-1.0s"><g transform="translate(0 249)"><path class="wg" style="animation-delay:-0.06s" d="M-10 28 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.53s" d="M16 14 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.60s" d="M42 0 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.59s" d="M68 14 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.20s" d="M94 28 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/></g></g>
+<g class="sc s1" filter="url(#sh)">
+<text x="600" y="140" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="40" font-weight="600" fill="#ffffff">SingQ의 여덟·아홉·열 번째 노래묶음</text>
+<text x="600" y="245" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="86" font-weight="800" fill="url(#gold)">조용필 · 김건모 · 신승훈</text>
+</g>
+<g class="sc s2" filter="url(#sh)">
+<text x="600" y="120" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="54" font-weight="800" fill="url(#gold)">38곡을 더해 모두 301곡</text>
+<text x="600" y="190" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="30" font-weight="500" fill="#fff">조용필 13곡 · 단발머리 · 창밖의 여자 · 모나리자 …</text>
+<text x="600" y="240" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="30" font-weight="500" fill="#fff">김건모 9곡 · 서울의 달 · 잠 못 드는 밤 비는 내리고 …</text>
+<text x="600" y="290" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="30" font-weight="500" fill="#fff">신승훈 13곡 · 보이지 않는 사랑 · I Believe …</text>
+</g>
+<g class="sc s3" filter="url(#sh)">
+<text x="600" y="150" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="44" font-weight="800" fill="url(#gold)">SingQ Songs에서 가수 이름을 눌러보세요!</text>
+<text x="600" y="225" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="30" font-weight="500" fill="#fff">곡목을 클릭만 하면 노래 잔치상이 차려집니다</text>
+<text x="600" y="290" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="26" font-weight="500" fill="#ffffff">Cho Yong-pil, Kim Gun-mo, Shin Seung-hun — 38 new songs, 301 in all</text>
+</g>
+<rect width="1200" height="420" rx="28" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="3"/>
+</g></svg>
