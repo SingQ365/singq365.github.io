@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="SingQ의 열두 번째 노래묶음, 아이유 노래모음! 8곡 · 영상 8개. SingQ Songs에서 '아이유'를 눌러보세요!">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3c3a7a"/><stop offset=".5" stop-color="#8a6cc0"/><stop offset=".82" stop-color="#d9a3d6"/><stop offset="1" stop-color="#f0c3cf"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#ffe2a8"/></linearGradient>
+<filter id="sh" x="-10%" y="-30%" width="120%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1a2a4a" flood-opacity=".6"/></filter>
+<clipPath id="clip"><rect width="1200" height="420" rx="28"/></clipPath>
+</defs>
+<style>
+.sc{opacity:0;animation:sc 12s infinite;transform-box:fill-box;transform-origin:center}
+.s2{animation-delay:4s}.s3{animation-delay:8s}
+@keyframes sc{0%{opacity:0;transform:translateY(16px)}4%{opacity:1;transform:none}29%{opacity:1;transform:none}33.3%{opacity:0;transform:translateY(-12px)}100%{opacity:0}}
+.ft{animation:ft linear infinite;opacity:0}
+@keyframes ft{0%{transform:translateX(0);opacity:0}12%{opacity:.35}88%{opacity:.35}100%{transform:translateX(-1500px);opacity:0}}
+.cl{animation:cl linear infinite}
+@keyframes cl{from{transform:translateX(0)}to{transform:translateX(-1500px)}}
+.bd{animation:bd linear infinite}
+@keyframes bd{from{transform:translate(-200px,60px)}to{transform:translate(1450px,-90px)}}
+.wg{animation:wg .7s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
+@keyframes wg{from{transform:scaleY(1)}to{transform:scaleY(.45)}}
+@media (prefers-reduced-motion:reduce){.ft,.cl,.bd,.wg,.sc{animation:none}.s1{opacity:1}}
+</style>
+<g clip-path="url(#clip)">
+<rect width="1200" height="420" fill="url(#sky)"/>
+<g class="cl" style="animation-duration:76s;animation-delay:-54s"><g transform="translate(661 218) scale(0.98)" fill="#fff" opacity=".55"><ellipse cx="0" cy="0" rx="70" ry="22"/><ellipse cx="30" cy="-14" rx="40" ry="22"/><ellipse cx="-30" cy="-8" rx="34" ry="18"/></g></g>
+<g class="cl" style="animation-duration:89s;animation-delay:-28s"><g transform="translate(1326 162) scale(1.00)" fill="#fff" opacity=".55"><ellipse cx="0" cy="0" rx="70" ry="22"/><ellipse cx="30" cy="-14" rx="40" ry="22"/><ellipse cx="-30" cy="-8" rx="34" ry="18"/></g></g>
+<g class="cl" style="animation-duration:93s;animation-delay:-37s"><g transform="translate(977 79) scale(1.18)" fill="#fff" opacity=".55"><ellipse cx="0" cy="0" rx="70" ry="22"/><ellipse cx="30" cy="-14" rx="40" ry="22"/><ellipse cx="-30" cy="-8" rx="34" ry="18"/></g></g>
+<g class="cl" style="animation-duration:73s;animation-delay:-28s"><g transform="translate(1416 243) scale(0.84)" fill="#fff" opacity=".55"><ellipse cx="0" cy="0" rx="70" ry="22"/><ellipse cx="30" cy="-14" rx="40" ry="22"/><ellipse cx="-30" cy="-8" rx="34" ry="18"/></g></g>
+<g class="cl" style="animation-duration:78s;animation-delay:-12s"><g transform="translate(560 83) scale(0.73)" fill="#fff" opacity=".55"><ellipse cx="0" cy="0" rx="70" ry="22"/><ellipse cx="30" cy="-14" rx="40" ry="22"/><ellipse cx="-30" cy="-8" rx="34" ry="18"/></g></g>
+<g class="cl" style="animation-duration:86s;animation-delay:-47s"><g transform="translate(773 128) scale(1.37)" fill="#fff" opacity=".55"><ellipse cx="0" cy="0" rx="70" ry="22"/><ellipse cx="30" cy="-14" rx="40" ry="22"/><ellipse cx="-30" cy="-8" rx="34" ry="18"/></g></g>
+<text class="ft" x="1220" y="52" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="20" fill="#ffffff" style="animation-duration:31.5s;animation-delay:-3.3s">좋은 날</text>
+<text class="ft" x="1220" y="96" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#ffffff" style="animation-duration:27.7s;animation-delay:-21.1s">너랑 나</text>
+<text class="ft" x="1220" y="140" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#ffffff" style="animation-duration:31.7s;animation-delay:-17.9s">Celebrity</text>
+<text class="ft" x="1220" y="184" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="20" fill="#ffffff" style="animation-duration:28.3s;animation-delay:-18.2s">밤편지</text>
+<text class="ft" x="1220" y="228" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="20" fill="#ffffff" style="animation-duration:26.7s;animation-delay:-11.8s">여름밤의 꿈</text>
+<text class="ft" x="1220" y="62" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#ffffff" style="animation-duration:24.3s;animation-delay:-18.3s">비밀</text>
+<text class="ft" x="1220" y="108" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#ffffff" style="animation-duration:25.3s;animation-delay:-0.0s">금요일에 만나요</text>
+<text class="ft" x="1220" y="150" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#ffffff" style="animation-duration:31.4s;animation-delay:-22.8s">에잇</text>
+<text class="ft" x="1220" y="196" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#ffffff" style="animation-duration:25.4s;animation-delay:-9.9s">좋은 날</text>
+<text class="ft" x="1220" y="240" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="20" fill="#ffffff" style="animation-duration:31.8s;animation-delay:-27.1s">밤편지</text>
+<text class="ft" x="1220" y="74" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#ffffff" style="animation-duration:31.1s;animation-delay:-29.1s">에잇</text>
+<path d="M0 340 Q200 300 420 330 T860 320 T1200 330 V420 H0Z" fill="#6a5a9a"/><path d="M0 370 Q260 340 560 368 T1200 360 V420 H0Z" fill="#4a3f78"/>
+<g class="bd" style="animation-duration:18.7s;animation-delay:-16.2s"><g transform="translate(0 225)"><path class="wg" style="animation-delay:-0.21s" d="M-10 28 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.17s" d="M16 14 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.46s" d="M42 0 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.11s" d="M68 14 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.02s" d="M94 28 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/></g></g>
+<g class="bd" style="animation-duration:17.8s;animation-delay:-9.9s"><g transform="translate(0 280)"><path class="wg" style="animation-delay:-0.66s" d="M-10 28 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.03s" d="M16 14 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.24s" d="M42 0 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.47s" d="M68 14 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.05s" d="M94 28 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/></g></g>
+<g class="bd" style="animation-duration:19.0s;animation-delay:-13.3s"><g transform="translate(0 283)"><path class="wg" style="animation-delay:-0.66s" d="M-10 28 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.36s" d="M16 14 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.25s" d="M42 0 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.53s" d="M68 14 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.47s" d="M94 28 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/></g></g>
+<g class="sc s1" filter="url(#sh)">
+<text x="600" y="150" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="40" font-weight="600" fill="#ffffff">SingQ의 열두 번째 노래묶음</text>
+<text x="600" y="250" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="96" font-weight="800" fill="url(#gold)">아이유 노래모음</text>
+</g>
+<g class="sc s2" filter="url(#sh)">
+<text x="600" y="160" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="64" font-weight="800" fill="url(#gold)">8곡 · 영상 8개</text>
+<text x="600" y="235" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="30" font-weight="500" fill="#fff">좋은 날 · 너랑 나 · 밤편지 · 금요일에 만나요</text>
+<text x="600" y="285" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="30" font-weight="500" fill="#fff">Celebrity · 에잇 · 비밀 · 여름밤의 꿈</text>
+</g>
+<g class="sc s3" filter="url(#sh)">
+<text x="600" y="150" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="44" font-weight="800" fill="url(#gold)">SingQ Songs에서 '아이유'를 눌러보세요!</text>
+<text x="600" y="225" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="30" font-weight="500" fill="#fff">곡목을 클릭만 하면 노래 잔치상이 차려집니다</text>
+<text x="600" y="290" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="26" font-weight="500" fill="#ffffff">IU collection — 8 songs, 8 videos, in SingQ Songs</text>
+</g>
+<rect width="1200" height="420" rx="28" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="3"/>
+</g></svg>
