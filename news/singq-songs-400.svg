@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="SingQ의 SingQ Songs 400곡! 콘서트7080 무대 26곡을 더했습니다. SingQ Songs에서 '콘서트7080'을 눌러보세요!">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a2e1e"/><stop offset=".5" stop-color="#a65a2e"/><stop offset=".82" stop-color="#e8a45a"/><stop offset="1" stop-color="#f6d18a"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#ffe2a8"/></linearGradient>
+<filter id="sh" x="-10%" y="-30%" width="120%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1a2a4a" flood-opacity=".6"/></filter>
+<clipPath id="clip"><rect width="1200" height="420" rx="28"/></clipPath>
+</defs>
+<style>
+.sc{opacity:0;animation:sc 12s infinite;transform-box:fill-box;transform-origin:center}
+.s2{animation-delay:4s}.s3{animation-delay:8s}
+@keyframes sc{0%{opacity:0;transform:translateY(16px)}4%{opacity:1;transform:none}29%{opacity:1;transform:none}33.3%{opacity:0;transform:translateY(-12px)}100%{opacity:0}}
+.ft{animation:ft linear infinite;opacity:0}
+@keyframes ft{0%{transform:translateX(0);opacity:0}12%{opacity:.35}88%{opacity:.35}100%{transform:translateX(-1500px);opacity:0}}
+.cl{animation:cl linear infinite}
+@keyframes cl{from{transform:translateX(0)}to{transform:translateX(-1500px)}}
+.bd{animation:bd linear infinite}
+@keyframes bd{from{transform:translate(-200px,60px)}to{transform:translate(1450px,-90px)}}
+.wg{animation:wg .7s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
+@keyframes wg{from{transform:scaleY(1)}to{transform:scaleY(.45)}}
+@media (prefers-reduced-motion:reduce){.ft,.cl,.bd,.wg,.sc{animation:none}.s1{opacity:1}}
+</style>
+<g clip-path="url(#clip)">
+<rect width="1200" height="420" fill="url(#sky)"/>
+<g class="cl" style="animation-duration:63s;animation-delay:-42s"><g transform="translate(814 64) scale(0.71)" fill="#fff" opacity=".55"><ellipse cx="0" cy="0" rx="70" ry="22"/><ellipse cx="30" cy="-14" rx="40" ry="22"/><ellipse cx="-30" cy="-8" rx="34" ry="18"/></g></g>
+<g class="cl" style="animation-duration:103s;animation-delay:-1s"><g transform="translate(289 125) scale(0.98)" fill="#fff" opacity=".55"><ellipse cx="0" cy="0" rx="70" ry="22"/><ellipse cx="30" cy="-14" rx="40" ry="22"/><ellipse cx="-30" cy="-8" rx="34" ry="18"/></g></g>
+<g class="cl" style="animation-duration:60s;animation-delay:-29s"><g transform="translate(874 169) scale(1.36)" fill="#fff" opacity=".55"><ellipse cx="0" cy="0" rx="70" ry="22"/><ellipse cx="30" cy="-14" rx="40" ry="22"/><ellipse cx="-30" cy="-8" rx="34" ry="18"/></g></g>
+<g class="cl" style="animation-duration:85s;animation-delay:-43s"><g transform="translate(220 183) scale(1.14)" fill="#fff" opacity=".55"><ellipse cx="0" cy="0" rx="70" ry="22"/><ellipse cx="30" cy="-14" rx="40" ry="22"/><ellipse cx="-30" cy="-8" rx="34" ry="18"/></g></g>
+<g class="cl" style="animation-duration:69s;animation-delay:-9s"><g transform="translate(595 153) scale(1.36)" fill="#fff" opacity=".55"><ellipse cx="0" cy="0" rx="70" ry="22"/><ellipse cx="30" cy="-14" rx="40" ry="22"/><ellipse cx="-30" cy="-8" rx="34" ry="18"/></g></g>
+<g class="cl" style="animation-duration:88s;animation-delay:-70s"><g transform="translate(1024 151) scale(1.16)" fill="#fff" opacity=".55"><ellipse cx="0" cy="0" rx="70" ry="22"/><ellipse cx="30" cy="-14" rx="40" ry="22"/><ellipse cx="-30" cy="-8" rx="34" ry="18"/></g></g>
+<text class="ft" x="1220" y="52" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#ffffff" style="animation-duration:31.1s;animation-delay:-19.1s">그리움만 쌓이네</text>
+<text class="ft" x="1220" y="96" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#ffffff" style="animation-duration:27.4s;animation-delay:-23.9s">편지</text>
+<text class="ft" x="1220" y="140" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#ffffff" style="animation-duration:22.9s;animation-delay:-7.9s">가을비 우산 속</text>
+<text class="ft" x="1220" y="184" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#ffffff" style="animation-duration:31.8s;animation-delay:-28.9s">칵테일 사랑</text>
+<text class="ft" x="1220" y="228" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="20" fill="#ffffff" style="animation-duration:25.2s;animation-delay:-20.7s">하얀 민들레</text>
+<text class="ft" x="1220" y="62" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="20" fill="#ffffff" style="animation-duration:27.9s;animation-delay:-13.6s">솔개</text>
+<text class="ft" x="1220" y="108" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#ffffff" style="animation-duration:23.5s;animation-delay:-0.8s">가슴앓이</text>
+<text class="ft" x="1220" y="150" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#ffffff" style="animation-duration:30.3s;animation-delay:-2.8s">님에게</text>
+<text class="ft" x="1220" y="196" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#ffffff" style="animation-duration:27.1s;animation-delay:-3.5s">사랑의 진실</text>
+<text class="ft" x="1220" y="240" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#ffffff" style="animation-duration:30.7s;animation-delay:-5.3s">너를 사랑하고도</text>
+<text class="ft" x="1220" y="74" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#ffffff" style="animation-duration:28.3s;animation-delay:-25.7s">그대 그리고 나</text>
+<path d="M0 340 Q200 300 420 330 T860 320 T1200 330 V420 H0Z" fill="#7a4a2a"/><path d="M0 370 Q260 340 560 368 T1200 360 V420 H0Z" fill="#4e2e1a"/>
+<g class="bd" style="animation-duration:18.3s;animation-delay:-4.4s"><g transform="translate(0 174)"><path class="wg" style="animation-delay:-0.08s" d="M-10 28 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.09s" d="M16 14 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.46s" d="M42 0 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.40s" d="M68 14 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.38s" d="M94 28 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/></g></g>
+<g class="bd" style="animation-duration:22.3s;animation-delay:-15.4s"><g transform="translate(0 264)"><path class="wg" style="animation-delay:-0.13s" d="M-10 28 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.58s" d="M16 14 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.13s" d="M42 0 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.48s" d="M68 14 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.39s" d="M94 28 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/></g></g>
+<g class="bd" style="animation-duration:18.1s;animation-delay:-14.5s"><g transform="translate(0 151)"><path class="wg" style="animation-delay:-0.07s" d="M-10 28 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.56s" d="M16 14 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.48s" d="M42 0 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.68s" d="M68 14 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.43s" d="M94 28 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#24324a" stroke-width="2.4" stroke-linecap="round"/></g></g>
+<g class="sc s1" filter="url(#sh)">
+<text x="600" y="150" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="40" font-weight="600" fill="#ffffff">SingQ Songs</text>
+<text x="600" y="250" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="96" font-weight="800" fill="url(#gold)">400곡!</text>
+</g>
+<g class="sc s2" filter="url(#sh)">
+<text x="600" y="160" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="64" font-weight="800" fill="url(#gold)">콘서트7080 무대 26곡</text>
+<text x="600" y="235" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="30" font-weight="500" fill="#fff">그리움만 쌓이네 · 편지 · 가을비 우산 속 · 칵테일 사랑</text>
+<text x="600" y="285" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="30" font-weight="500" fill="#fff">하얀 민들레 · 솔개 · 가슴앓이 · 총 맞은 것처럼 …</text>
+</g>
+<g class="sc s3" filter="url(#sh)">
+<text x="600" y="150" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="44" font-weight="800" fill="url(#gold)">SingQ Songs에서 '콘서트7080'을 눌러보세요!</text>
+<text x="600" y="225" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="30" font-weight="500" fill="#fff">곡목을 클릭만 하면 노래 잔치상이 차려집니다</text>
+<text x="600" y="290" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="26" font-weight="500" fill="#ffffff">SingQ Songs hits 400 — 26 stages from Concert 7080</text>
+</g>
+<rect width="1200" height="420" rx="28" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="3"/>
+</g></svg>
