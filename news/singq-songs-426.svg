@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="SingQ Songs 426곡! 조용필 노래 7곡과 요즘 발라드를 더했습니다.">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b2450"/><stop offset=".5" stop-color="#3f3f8a"/><stop offset=".82" stop-color="#8a6ab8"/><stop offset="1" stop-color="#e3a7c6"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#ffe2a8"/></linearGradient>
+<filter id="sh" x="-10%" y="-30%" width="120%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1a2a4a" flood-opacity=".6"/></filter>
+<clipPath id="clip"><rect width="1200" height="420" rx="28"/></clipPath>
+</defs>
+<style>
+.sc{opacity:0;animation:sc 12s infinite;transform-box:fill-box;transform-origin:center}
+.s2{animation-delay:4s}.s3{animation-delay:8s}
+@keyframes sc{0%{opacity:0;transform:translateY(16px)}4%{opacity:1;transform:none}29%{opacity:1;transform:none}33.3%{opacity:0;transform:translateY(-12px)}100%{opacity:0}}
+.ft{animation:ft linear infinite;opacity:0}
+@keyframes ft{0%{transform:translateX(0);opacity:0}12%{opacity:.35}88%{opacity:.35}100%{transform:translateX(-1500px);opacity:0}}
+.cl{animation:cl linear infinite}
+@keyframes cl{from{transform:translateX(0)}to{transform:translateX(-1500px)}}
+.bd{animation:bd linear infinite}
+@keyframes bd{from{transform:translate(-200px,60px)}to{transform:translate(1450px,-90px)}}
+.wg{animation:wg .7s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
+@keyframes wg{from{transform:scaleY(1)}to{transform:scaleY(.45)}}
+@media (prefers-reduced-motion:reduce){.ft,.cl,.bd,.wg,.sc{animation:none}.s1{opacity:1}}
+</style>
+<g clip-path="url(#clip)">
+<rect width="1200" height="420" fill="url(#sky)"/>
+<g class="cl" style="animation-duration:101s;animation-delay:-54s"><g transform="translate(1289 156) scale(0.97)" fill="#fff" opacity=".55"><ellipse cx="0" cy="0" rx="70" ry="22"/><ellipse cx="30" cy="-14" rx="40" ry="22"/><ellipse cx="-30" cy="-8" rx="34" ry="18"/></g></g>
+<g class="cl" style="animation-duration:96s;animation-delay:-23s"><g transform="translate(371 226) scale(0.71)" fill="#fff" opacity=".55"><ellipse cx="0" cy="0" rx="70" ry="22"/><ellipse cx="30" cy="-14" rx="40" ry="22"/><ellipse cx="-30" cy="-8" rx="34" ry="18"/></g></g>
+<g class="cl" style="animation-duration:70s;animation-delay:-28s"><g transform="translate(81 209) scale(1.13)" fill="#fff" opacity=".55"><ellipse cx="0" cy="0" rx="70" ry="22"/><ellipse cx="30" cy="-14" rx="40" ry="22"/><ellipse cx="-30" cy="-8" rx="34" ry="18"/></g></g>
+<g class="cl" style="animation-duration:99s;animation-delay:-44s"><g transform="translate(600 200) scale(0.86)" fill="#fff" opacity=".55"><ellipse cx="0" cy="0" rx="70" ry="22"/><ellipse cx="30" cy="-14" rx="40" ry="22"/><ellipse cx="-30" cy="-8" rx="34" ry="18"/></g></g>
+<g class="cl" style="animation-duration:66s;animation-delay:-7s"><g transform="translate(674 120) scale(1.16)" fill="#fff" opacity=".55"><ellipse cx="0" cy="0" rx="70" ry="22"/><ellipse cx="30" cy="-14" rx="40" ry="22"/><ellipse cx="-30" cy="-8" rx="34" ry="18"/></g></g>
+<g class="cl" style="animation-duration:88s;animation-delay:-87s"><g transform="translate(817 41) scale(0.99)" fill="#fff" opacity=".55"><ellipse cx="0" cy="0" rx="70" ry="22"/><ellipse cx="30" cy="-14" rx="40" ry="22"/><ellipse cx="-30" cy="-8" rx="34" ry="18"/></g></g>
+<text class="ft" x="1220" y="52" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="20" fill="#ffffff" style="animation-duration:23.2s;animation-delay:-2.4s">꿈</text>
+<text class="ft" x="1220" y="96" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#ffffff" style="animation-duration:29.1s;animation-delay:-12.3s">그 겨울의 찻집</text>
+<text class="ft" x="1220" y="140" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#ffffff" style="animation-duration:23.0s;animation-delay:-1.3s">여행을 떠나요</text>
+<text class="ft" x="1220" y="184" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#ffffff" style="animation-duration:25.2s;animation-delay:-14.4s">미지의 세계</text>
+<text class="ft" x="1220" y="228" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#ffffff" style="animation-duration:25.2s;animation-delay:-15.5s">헤어지자 말해요</text>
+<text class="ft" x="1220" y="62" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="20" fill="#ffffff" style="animation-duration:23.5s;animation-delay:-10.9s">그라데이션</text>
+<text class="ft" x="1220" y="108" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#ffffff" style="animation-duration:29.5s;animation-delay:-18.5s">천상연</text>
+<text class="ft" x="1220" y="150" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#ffffff" style="animation-duration:25.7s;animation-delay:-10.9s">애상</text>
+<text class="ft" x="1220" y="196" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="20" fill="#ffffff" style="animation-duration:23.1s;animation-delay:-18.5s">밤무대</text>
+<text class="ft" x="1220" y="240" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="20" fill="#ffffff" style="animation-duration:22.3s;animation-delay:-9.2s">부산에 가면</text>
+<text class="ft" x="1220" y="74" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#ffffff" style="animation-duration:30.8s;animation-delay:-4.4s">뱃노래</text>
+<path d="M0 340 Q200 300 420 330 T860 320 T1200 330 V420 H0Z" fill="#2e2a5a"/><path d="M0 370 Q260 340 560 368 T1200 360 V420 H0Z" fill="#1c1a3c"/>
+<g class="bd" style="animation-duration:22.7s;animation-delay:-6.2s"><g transform="translate(0 253)"><path class="wg" style="animation-delay:-0.12s" d="M-10 28 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#f0e6ff" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.54s" d="M16 14 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#f0e6ff" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.52s" d="M42 0 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#f0e6ff" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.35s" d="M68 14 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#f0e6ff" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.45s" d="M94 28 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#f0e6ff" stroke-width="2.4" stroke-linecap="round"/></g></g>
+<g class="bd" style="animation-duration:21.0s;animation-delay:-0.7s"><g transform="translate(0 178)"><path class="wg" style="animation-delay:-0.01s" d="M-10 28 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#f0e6ff" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.42s" d="M16 14 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#f0e6ff" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.02s" d="M42 0 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#f0e6ff" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.35s" d="M68 14 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#f0e6ff" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.55s" d="M94 28 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#f0e6ff" stroke-width="2.4" stroke-linecap="round"/></g></g>
+<g class="bd" style="animation-duration:21.7s;animation-delay:-3.3s"><g transform="translate(0 164)"><path class="wg" style="animation-delay:-0.32s" d="M-10 28 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#f0e6ff" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.17s" d="M16 14 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#f0e6ff" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.66s" d="M42 0 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#f0e6ff" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.38s" d="M68 14 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#f0e6ff" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.41s" d="M94 28 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#f0e6ff" stroke-width="2.4" stroke-linecap="round"/></g></g>
+<g class="sc s1" filter="url(#sh)">
+<text x="600" y="150" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="40" font-weight="600" fill="#ffffff">SingQ Songs</text>
+<text x="600" y="250" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="96" font-weight="800" fill="url(#gold)">426곡!</text>
+</g>
+<g class="sc s2" filter="url(#sh)">
+<text x="600" y="160" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="64" font-weight="800" fill="url(#gold)">조용필 노래 7곡 더</text>
+<text x="600" y="235" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="30" font-weight="500" fill="#fff">꿈 · 그 겨울의 찻집 · 여행을 떠나요 · 미지의 세계</text>
+<text x="600" y="285" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="30" font-weight="500" fill="#fff">박정현의 「이젠 그랬으면 좋겠네」 · 바비킴의 「추억 속의 재회」 …</text>
+</g>
+<g class="sc s3" filter="url(#sh)">
+<text x="600" y="150" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="54" font-weight="800" fill="url(#gold)">요즘 발라드도 함께</text>
+<text x="600" y="225" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="30" font-weight="500" fill="#fff">헤어지자 말해요 · 그라데이션 · 천상연 · 애상 · 밤무대</text>
+<text x="600" y="290" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="26" font-weight="500" fill="#ffffff">SingQ Songs: 26 new songs, 426 in all</text>
+</g>
+<rect width="1200" height="420" rx="28" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="3"/>
+</g></svg>
