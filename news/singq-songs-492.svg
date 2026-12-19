@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="SingQ Songs 492곡! 이광조 10곡, 김장훈 8곡, 열린음악회 무대를 더했습니다.">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#062a2e"/><stop offset=".5" stop-color="#0e5a5a"/><stop offset=".82" stop-color="#3a9a8a"/><stop offset="1" stop-color="#cfe8b0"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#ffe2a8"/></linearGradient>
+<filter id="sh" x="-10%" y="-30%" width="120%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1a2a4a" flood-opacity=".6"/></filter>
+<clipPath id="clip"><rect width="1200" height="420" rx="28"/></clipPath>
+</defs>
+<style>
+.sc{opacity:0;animation:sc 12s infinite;transform-box:fill-box;transform-origin:center}
+.s2{animation-delay:4s}.s3{animation-delay:8s}
+@keyframes sc{0%{opacity:0;transform:translateY(16px)}4%{opacity:1;transform:none}29%{opacity:1;transform:none}33.3%{opacity:0;transform:translateY(-12px)}100%{opacity:0}}
+.ft{animation:ft linear infinite;opacity:0}
+@keyframes ft{0%{transform:translateX(0);opacity:0}12%{opacity:.35}88%{opacity:.35}100%{transform:translateX(-1500px);opacity:0}}
+.cl{animation:cl linear infinite}
+@keyframes cl{from{transform:translateX(0)}to{transform:translateX(-1500px)}}
+.bd{animation:bd linear infinite}
+@keyframes bd{from{transform:translate(-200px,60px)}to{transform:translate(1450px,-90px)}}
+.wg{animation:wg .7s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
+@keyframes wg{from{transform:scaleY(1)}to{transform:scaleY(.45)}}
+@media (prefers-reduced-motion:reduce){.ft,.cl,.bd,.wg,.sc{animation:none}.s1{opacity:1}}
+</style>
+<g clip-path="url(#clip)">
+<rect width="1200" height="420" fill="url(#sky)"/>
+<g class="cl" style="animation-duration:91s;animation-delay:-53s"><g transform="translate(89 132) scale(0.89)" fill="#fff" opacity=".55"><ellipse cx="0" cy="0" rx="70" ry="22"/><ellipse cx="30" cy="-14" rx="40" ry="22"/><ellipse cx="-30" cy="-8" rx="34" ry="18"/></g></g>
+<g class="cl" style="animation-duration:74s;animation-delay:-67s"><g transform="translate(880 158) scale(1.03)" fill="#fff" opacity=".55"><ellipse cx="0" cy="0" rx="70" ry="22"/><ellipse cx="30" cy="-14" rx="40" ry="22"/><ellipse cx="-30" cy="-8" rx="34" ry="18"/></g></g>
+<g class="cl" style="animation-duration:97s;animation-delay:-38s"><g transform="translate(361 186) scale(0.85)" fill="#fff" opacity=".55"><ellipse cx="0" cy="0" rx="70" ry="22"/><ellipse cx="30" cy="-14" rx="40" ry="22"/><ellipse cx="-30" cy="-8" rx="34" ry="18"/></g></g>
+<g class="cl" style="animation-duration:62s;animation-delay:-17s"><g transform="translate(1465 192) scale(1.32)" fill="#fff" opacity=".55"><ellipse cx="0" cy="0" rx="70" ry="22"/><ellipse cx="30" cy="-14" rx="40" ry="22"/><ellipse cx="-30" cy="-8" rx="34" ry="18"/></g></g>
+<g class="cl" style="animation-duration:103s;animation-delay:-89s"><g transform="translate(807 173) scale(0.93)" fill="#fff" opacity=".55"><ellipse cx="0" cy="0" rx="70" ry="22"/><ellipse cx="30" cy="-14" rx="40" ry="22"/><ellipse cx="-30" cy="-8" rx="34" ry="18"/></g></g>
+<g class="cl" style="animation-duration:86s;animation-delay:-3s"><g transform="translate(468 70) scale(1.11)" fill="#fff" opacity=".55"><ellipse cx="0" cy="0" rx="70" ry="22"/><ellipse cx="30" cy="-14" rx="40" ry="22"/><ellipse cx="-30" cy="-8" rx="34" ry="18"/></g></g>
+<text class="ft" x="1220" y="52" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#ffffff" style="animation-duration:25.6s;animation-delay:-11.3s">가까이 하기엔 너무 먼 당신</text>
+<text class="ft" x="1220" y="96" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#ffffff" style="animation-duration:24.6s;animation-delay:-19.5s">나들이</text>
+<text class="ft" x="1220" y="140" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#ffffff" style="animation-duration:25.7s;animation-delay:-7.0s">세상이 그대를 속일지라도</text>
+<text class="ft" x="1220" y="184" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#ffffff" style="animation-duration:29.1s;animation-delay:-8.5s">난 남자다</text>
+<text class="ft" x="1220" y="228" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#ffffff" style="animation-duration:26.2s;animation-delay:-5.2s">나는 반딧불</text>
+<text class="ft" x="1220" y="62" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="20" fill="#ffffff" style="animation-duration:31.7s;animation-delay:-31.5s">칵테일 사랑</text>
+<text class="ft" x="1220" y="108" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#ffffff" style="animation-duration:23.6s;animation-delay:-11.5s">1960년 겨울</text>
+<text class="ft" x="1220" y="150" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#ffffff" style="animation-duration:24.3s;animation-delay:-21.1s">손님</text>
+<text class="ft" x="1220" y="196" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#ffffff" style="animation-duration:28.9s;animation-delay:-6.7s">우울한 편지</text>
+<text class="ft" x="1220" y="240" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#ffffff" style="animation-duration:25.8s;animation-delay:-13.4s">슬픈 인연</text>
+<text class="ft" x="1220" y="74" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#ffffff" style="animation-duration:23.2s;animation-delay:-6.7s">눈물의 파티</text>
+<path d="M0 340 Q200 300 420 330 T860 320 T1200 330 V420 H0Z" fill="#0c3a3a"/><path d="M0 370 Q260 340 560 368 T1200 360 V420 H0Z" fill="#062424"/>
+<g class="bd" style="animation-duration:20.5s;animation-delay:-15.3s"><g transform="translate(0 256)"><path class="wg" style="animation-delay:-0.48s" d="M-10 28 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#f0e6ff" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.16s" d="M16 14 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#f0e6ff" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.60s" d="M42 0 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#f0e6ff" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.05s" d="M68 14 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#f0e6ff" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.06s" d="M94 28 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#f0e6ff" stroke-width="2.4" stroke-linecap="round"/></g></g>
+<g class="bd" style="animation-duration:20.1s;animation-delay:-12.1s"><g transform="translate(0 282)"><path class="wg" style="animation-delay:-0.28s" d="M-10 28 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#f0e6ff" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.34s" d="M16 14 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#f0e6ff" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.11s" d="M42 0 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#f0e6ff" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.55s" d="M68 14 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#f0e6ff" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.21s" d="M94 28 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#f0e6ff" stroke-width="2.4" stroke-linecap="round"/></g></g>
+<g class="bd" style="animation-duration:16.5s;animation-delay:-12.9s"><g transform="translate(0 179)"><path class="wg" style="animation-delay:-0.17s" d="M-10 28 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#f0e6ff" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.43s" d="M16 14 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#f0e6ff" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.27s" d="M42 0 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#f0e6ff" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.41s" d="M68 14 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#f0e6ff" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.68s" d="M94 28 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#f0e6ff" stroke-width="2.4" stroke-linecap="round"/></g></g>
+<g class="sc s1" filter="url(#sh)">
+<text x="600" y="150" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="40" font-weight="600" fill="#ffffff">SingQ Songs</text>
+<text x="600" y="250" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="96" font-weight="800" fill="url(#gold)">492곡!</text>
+</g>
+<g class="sc s2" filter="url(#sh)">
+<text x="600" y="160" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="60" font-weight="800" fill="url(#gold)">이광조 10곡 · 김장훈 8곡</text>
+<text x="600" y="235" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="30" font-weight="500" fill="#fff">가까이 하기엔 너무 먼 당신 · 나들이 · 세월 가면</text>
+<text x="600" y="285" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="30" font-weight="500" fill="#fff">세상이 그대를 속일지라도 · 난 남자다 · 나와 같다면 …</text>
+</g>
+<g class="sc s3" filter="url(#sh)">
+<text x="600" y="150" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="38" font-weight="800" fill="url(#gold)">새 갈래: 이광조 · 김장훈 · 열린음악회 · 들국화 · 조덕배</text>
+<text x="600" y="225" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="30" font-weight="500" fill="#fff">SingQ Songs에서 갈래 단추를 눌러보세요!</text>
+<text x="600" y="290" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="26" font-weight="500" fill="#ffffff">35 new songs — 492 in all</text>
+</g>
+<rect width="1200" height="420" rx="28" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="3"/>
+</g></svg>
