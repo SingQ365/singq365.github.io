@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="SingQ Songs 500곡 돌파! 503곡. 소수빈·곽진언의 김광석 노래, 더 시즌즈 무대를 더했습니다.">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1030"/><stop offset=".5" stop-color="#26306e"/><stop offset=".82" stop-color="#c0703a"/><stop offset="1" stop-color="#ffd27a"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#ffe2a8"/></linearGradient>
+<filter id="sh" x="-10%" y="-30%" width="120%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1a2a4a" flood-opacity=".6"/></filter>
+<clipPath id="clip"><rect width="1200" height="420" rx="28"/></clipPath>
+</defs>
+<style>
+.sc{opacity:0;animation:sc 12s infinite;transform-box:fill-box;transform-origin:center}
+.s2{animation-delay:4s}.s3{animation-delay:8s}
+@keyframes sc{0%{opacity:0;transform:translateY(16px)}4%{opacity:1;transform:none}29%{opacity:1;transform:none}33.3%{opacity:0;transform:translateY(-12px)}100%{opacity:0}}
+.ft{animation:ft linear infinite;opacity:0}
+@keyframes ft{0%{transform:translateX(0);opacity:0}12%{opacity:.35}88%{opacity:.35}100%{transform:translateX(-1500px);opacity:0}}
+.cl{animation:cl linear infinite}
+@keyframes cl{from{transform:translateX(0)}to{transform:translateX(-1500px)}}
+.bd{animation:bd linear infinite}
+@keyframes bd{from{transform:translate(-200px,60px)}to{transform:translate(1450px,-90px)}}
+.wg{animation:wg .7s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
+@keyframes wg{from{transform:scaleY(1)}to{transform:scaleY(.45)}}
+@media (prefers-reduced-motion:reduce){.ft,.cl,.bd,.wg,.sc{animation:none}.s1{opacity:1}}
+</style>
+<g clip-path="url(#clip)">
+<rect width="1200" height="420" fill="url(#sky)"/>
+<g class="cl" style="animation-duration:61s;animation-delay:-46s"><g transform="translate(854 130) scale(1.11)" fill="#fff" opacity=".55"><ellipse cx="0" cy="0" rx="70" ry="22"/><ellipse cx="30" cy="-14" rx="40" ry="22"/><ellipse cx="-30" cy="-8" rx="34" ry="18"/></g></g>
+<g class="cl" style="animation-duration:79s;animation-delay:-73s"><g transform="translate(736 103) scale(0.87)" fill="#fff" opacity=".55"><ellipse cx="0" cy="0" rx="70" ry="22"/><ellipse cx="30" cy="-14" rx="40" ry="22"/><ellipse cx="-30" cy="-8" rx="34" ry="18"/></g></g>
+<g class="cl" style="animation-duration:73s;animation-delay:-23s"><g transform="translate(1347 206) scale(0.73)" fill="#fff" opacity=".55"><ellipse cx="0" cy="0" rx="70" ry="22"/><ellipse cx="30" cy="-14" rx="40" ry="22"/><ellipse cx="-30" cy="-8" rx="34" ry="18"/></g></g>
+<g class="cl" style="animation-duration:74s;animation-delay:-19s"><g transform="translate(24 210) scale(1.38)" fill="#fff" opacity=".55"><ellipse cx="0" cy="0" rx="70" ry="22"/><ellipse cx="30" cy="-14" rx="40" ry="22"/><ellipse cx="-30" cy="-8" rx="34" ry="18"/></g></g>
+<g class="cl" style="animation-duration:95s;animation-delay:-7s"><g transform="translate(282 108) scale(1.07)" fill="#fff" opacity=".55"><ellipse cx="0" cy="0" rx="70" ry="22"/><ellipse cx="30" cy="-14" rx="40" ry="22"/><ellipse cx="-30" cy="-8" rx="34" ry="18"/></g></g>
+<g class="cl" style="animation-duration:94s;animation-delay:-83s"><g transform="translate(154 103) scale(1.14)" fill="#fff" opacity=".55"><ellipse cx="0" cy="0" rx="70" ry="22"/><ellipse cx="30" cy="-14" rx="40" ry="22"/><ellipse cx="-30" cy="-8" rx="34" ry="18"/></g></g>
+<text class="ft" x="1220" y="52" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#ffffff" style="animation-duration:23.4s;animation-delay:-10.6s">그녀가 처음 울던 날</text>
+<text class="ft" x="1220" y="96" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="20" fill="#ffffff" style="animation-duration:22.2s;animation-delay:-11.3s">흐린 가을 하늘에 편지를 써</text>
+<text class="ft" x="1220" y="140" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="20" fill="#ffffff" style="animation-duration:23.7s;animation-delay:-16.6s">말하지 못한 내 사랑</text>
+<text class="ft" x="1220" y="184" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#ffffff" style="animation-duration:22.3s;animation-delay:-11.7s">기대어 앉은 오후에는</text>
+<text class="ft" x="1220" y="228" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#ffffff" style="animation-duration:24.6s;animation-delay:-5.9s">한번 더 이별</text>
+<text class="ft" x="1220" y="62" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#ffffff" style="animation-duration:31.8s;animation-delay:-13.4s">숙녀에게</text>
+<text class="ft" x="1220" y="108" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#ffffff" style="animation-duration:23.5s;animation-delay:-12.3s">더 아름다워져</text>
+<text class="ft" x="1220" y="150" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="18" fill="#ffffff" style="animation-duration:23.0s;animation-delay:-9.9s">사랑의 소동</text>
+<text class="ft" x="1220" y="196" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#ffffff" style="animation-duration:30.3s;animation-delay:-27.6s">우리 참 좋았는데</text>
+<text class="ft" x="1220" y="240" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="22" fill="#ffffff" style="animation-duration:22.2s;animation-delay:-12.1s">괜찮다고 말해줄 걸 그랬어</text>
+<text class="ft" x="1220" y="74" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="20" fill="#ffffff" style="animation-duration:31.8s;animation-delay:-16.8s">사랑이 아니라 말하지 말아요</text>
+<path d="M0 340 Q200 300 420 330 T860 320 T1200 330 V420 H0Z" fill="#1a1a40"/><path d="M0 370 Q260 340 560 368 T1200 360 V420 H0Z" fill="#0c0c24"/>
+<g class="bd" style="animation-duration:23.7s;animation-delay:-8.7s"><g transform="translate(0 250)"><path class="wg" style="animation-delay:-0.13s" d="M-10 28 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#f0e6ff" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.31s" d="M16 14 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#f0e6ff" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.61s" d="M42 0 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#f0e6ff" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.33s" d="M68 14 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#f0e6ff" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.32s" d="M94 28 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#f0e6ff" stroke-width="2.4" stroke-linecap="round"/></g></g>
+<g class="bd" style="animation-duration:22.4s;animation-delay:-3.4s"><g transform="translate(0 281)"><path class="wg" style="animation-delay:-0.67s" d="M-10 28 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#f0e6ff" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.12s" d="M16 14 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#f0e6ff" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.01s" d="M42 0 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#f0e6ff" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.28s" d="M68 14 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#f0e6ff" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.32s" d="M94 28 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#f0e6ff" stroke-width="2.4" stroke-linecap="round"/></g></g>
+<g class="bd" style="animation-duration:23.4s;animation-delay:-17.0s"><g transform="translate(0 201)"><path class="wg" style="animation-delay:-0.53s" d="M-10 28 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#f0e6ff" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.04s" d="M16 14 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#f0e6ff" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.13s" d="M42 0 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#f0e6ff" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.31s" d="M68 14 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#f0e6ff" stroke-width="2.4" stroke-linecap="round"/><path class="wg" style="animation-delay:-0.25s" d="M94 28 q5 -7 10 0 q5 -7 10 0" fill="none" stroke="#f0e6ff" stroke-width="2.4" stroke-linecap="round"/></g></g>
+<g class="sc s1" filter="url(#sh)">
+<text x="600" y="150" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="40" font-weight="600" fill="#ffffff">SingQ Songs</text>
+<text x="600" y="250" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="92" font-weight="800" fill="url(#gold)">500곡 돌파!</text>
+</g>
+<g class="sc s2" filter="url(#sh)">
+<text x="600" y="160" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="58" font-weight="800" fill="url(#gold)">소수빈 · 곽진언이 부른 김광석</text>
+<text x="600" y="235" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="30" font-weight="500" fill="#fff">그녀가 처음 울던 날 · 흐린 가을 하늘에 편지를 써</text>
+<text x="600" y="285" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="30" font-weight="500" fill="#fff">말하지 못한 내 사랑 · 기대어 앉은 오후에는</text>
+</g>
+<g class="sc s3" filter="url(#sh)">
+<text x="600" y="150" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="44" font-weight="800" fill="url(#gold)">새 갈래: 소수빈 · 더 시즌즈</text>
+<text x="600" y="225" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="30" font-weight="500" fill="#fff">지금 SingQ Songs는 503곡입니다</text>
+<text x="600" y="290" text-anchor="middle" font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" font-size="26" font-weight="500" fill="#ffffff">SingQ Songs passes 500 — 503 in all</text>
+</g>
+<rect width="1200" height="420" rx="28" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="3"/>
+</g></svg>
